@@ -22,5 +22,5 @@
 | Name | Description | Agents | Install / Tags | Security | Activity |
 | --- | --- | --- | --- | --- | --- |
 | **[Awesome GitHub Copilot](https://github.com/github/awesome-copilot)** `Official` | Official GitHub collection of Copilot custom instructions, agents, skills, hooks, and prompts, with a searchable catalog at awesome-copilot.github.com. | `GitHub Copilot` | `official` `copilot` `instructions` | — | ⭐ 41.8k<br><sub>2026-12-04</sub> |
-| **[AGENTS.md](https://github.com/agentsmd/agents.md)** `Official` | Official AGENTS.md open format — a README for coding agents, with a simple standard and examples for project briefs. | `Universal` | `official` `agents-md` `standard` | — | ⭐ 25.8k<br><sub>2026-09-10</sub> |
+| **[AGENTS.md](https://github.com/agentsmd/agents.md)** `Official` | Official AGENTS.md open format — a README for coding agents, with a simple standard and examples for project briefs. | `Universal` | `official` `agents-md` `standard` | — | ⭐ 25.9k<br><sub>2026-09-10</sub> |
 
