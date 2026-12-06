@@ -1,0 +1,12 @@
+name: Giky API Visual Planner
+repo: https://github.com/shisan12323/giky-api-visual-planner
+category: content-marketing
+official: false
+agents: [gemini-cli]
+includes: [skills, mcp]
+tags: [campaign-planning, product-photography, video-planning, price-estimation]
+install:
+  gemini-cli: gemini extensions install https://github.com/shisan12323/giky-api-visual-planner
+description:
+  en: Twenty workflows use the public Giky API catalog to plan campaign images and product clips. Separate media generation requires an account and prepaid credits.
+  zh: 二十个工作流使用 Giky API 公开目录规划营销图片和商品短片。另行生成媒体需要账户和预付额度。
