@@ -1,0 +1,11 @@
+name: Free LLM API Hub MCP
+repo: https://github.com/pacocartones/free-llm-api-hub
+category: data-research
+official: true
+agents: [universal]
+tags: [llm, free-tier, api, dataset, stdio, read-only]
+install:
+  claude-code: claude mcp add --transport stdio free-llm-api-hub -- npx -y free-llm-api-hub-mcp@0.2.1
+description:
+  en: Read-only MCP server that looks up free LLM API providers, their limits and OpenAI client configs from a dated, sourced dataset.
+  zh: 只读 MCP 服务器，从带日期和来源的数据集中查询免费 LLM API 提供商、额度限制和 OpenAI 客户端配置。
