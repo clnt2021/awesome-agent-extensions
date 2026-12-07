@@ -1,0 +1,12 @@
+name: OursMeme Perpetual DEX MCP
+repo: https://github.com/muranwirebaugh-cmyk/ours-mcp
+category: data-research
+official: true
+agents: [universal]
+tags: [crypto, defi, perpetual-futures, bnb-chain, pyth, trading, remote]
+install:
+  claude-code: claude mcp add --transport http oursmeme https://devapi.ours.meme/api/mcp
+  skills-cli: npx skills add muranwirebaugh-cmyk/oursmeme-agent-skills
+description:
+  en: Hosted remote MCP server (48 standard tools plus 50 Binance Agentic Wallet tools) for Pyth market data, funding analytics, and gasless 0-Fee or 0.02% Low-Fee BTC, ETH, and 24/7 Gold perpetual futures on BNB Chain.
+  zh: 托管远程 MCP 服务器（48 个通用工具与 50 个币安 Agentic Wallet 工具），支持 BNB Chain 上 Pyth 实时行情、资金费率查询及 BTC/ETH/全天候黄金 0-Fee 与 0.02% Low-Fee 免 Gas 永续合约交易。
