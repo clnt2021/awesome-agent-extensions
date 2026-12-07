@@ -47,6 +47,18 @@
     "scanner_version": "2.13.7",
     "mode": "static"
   },
+  "klingai-tech/claude-plugin": {
+    "score": 0,
+    "risk_score": 100,
+    "severity": "CRITICAL",
+    "recommendation": "DO_NOT_INSTALL",
+    "findings": 0,
+    "pushed_at": null,
+    "scanned_at": "2026-12-07",
+    "scanner": "NVIDIA/SkillSpector",
+    "scanner_version": "2.13.9",
+    "mode": "static"
+  },
   "ryze-ai-adgent/open-seo-mcp-skills": {
     "score": 49,
     "risk_score": 51,

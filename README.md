@@ -14,11 +14,11 @@
 
 Claude Code plugins are installable extension bundles that can combine Skills, slash commands, subagents, hooks, MCP servers, and complete workflows. They are useful when you want to reuse and distribute a repeatable agent workflow.
 
-Browse [all plugins (377)](docs/plugins.md), install one with `/plugin install <owner>/<repo>`, or add a marketplace with `/plugin marketplace add <owner>/<repo>`.
+Browse [all plugins (378)](docs/plugins.md), install one with `/plugin install <owner>/<repo>`, or add a marketplace with `/plugin marketplace add <owner>/<repo>`.
 
 ## Quick Views
 
-- [Plugins (377)](docs/plugins.md) · [Skills (1047)](docs/skills.md) · [MCP & Connectors (148)](docs/mcp.md) · [Subagents (66)](docs/subagents.md) · [Rules & Config (6)](docs/configuration.md) · [Commands (5)](docs/commands.md) · [Templates (4)](docs/templates.md) · [Automation & Hooks (6)](docs/automation.md) · [Extension Tooling (135)](docs/tools.md) · [Browse by Agent](docs/by-agent.md) · [Best Practices (51)](docs/guides.md)
+- [Plugins (378)](docs/plugins.md) · [Skills (1048)](docs/skills.md) · [MCP & Connectors (149)](docs/mcp.md) · [Subagents (66)](docs/subagents.md) · [Rules & Config (6)](docs/configuration.md) · [Commands (5)](docs/commands.md) · [Templates (4)](docs/templates.md) · [Automation & Hooks (6)](docs/automation.md) · [Extension Tooling (135)](docs/tools.md) · [Browse by Agent](docs/by-agent.md) · [Best Practices (51)](docs/guides.md)
 
 <details>
 <summary>Quick Install Cheatsheet</summary>
@@ -59,14 +59,14 @@ Every scannable **Skill, Plugin, MCP server, and Subagent** across these support
 
 ## Categories
 
-- [Official & Featured (207)](#official--featured)
+- [Official & Featured (208)](#official--featured)
 - [Coding & Engineering (201)](#coding-engineering) — Code generation, refactoring, testing, debugging, code review, and Git workflows.
 - [Frontend & Design (165)](#frontend-design) — UI engineering, design systems, browser automation, visual testing, and Figma integrations.
 - [Cloud, DevOps & Infrastructure (52)](#cloud-devops-infrastructure) — Deployment, containers, observability, databases, and cloud platform integrations.
 - [Agent Orchestration & Workflows (178)](#agent-orchestration-workflows) — Multi-agent coordination, planning pipelines, memory layers, and workflow automation.
 - [Data, Research & Knowledge (151)](#data-research-knowledge) — Web search, document processing, data analysis, academic research, and knowledge bases.
 - [Productivity & Collaboration (171)](#productivity-collaboration) — Docs, issue trackers, calendars, messaging platforms, and daily office workflows.
-- [Content & Marketing (249)](#content-marketing) — Writing, SEO, social media publishing, video/audio production, and growth workflows.
+- [Content & Marketing (250)](#content-marketing) — Writing, SEO, social media publishing, video/audio production, and growth workflows.
 - [Security & Compliance (49)](#security-compliance) — Vulnerability scanning, secret detection, guardrails, and compliance checks.
 - [Marketplaces, Specs & Tooling (55)](#marketplaces-specs-tooling) — Plugin marketplaces, skill registries, cross-agent installers, and authoring SDKs.
 
@@ -95,7 +95,7 @@ Every scannable **Skill, Plugin, MCP server, and Subagent** across these support
 | **[Awesome GitHub Copilot](https://github.com/github/awesome-copilot)** `Official` | `Config` | Official GitHub collection of Copilot custom instructions, agents, skills, hooks, and prompts, with a searchable catalog at awesome-copilot.github.com. | `GitHub Copilot` | — | ⭐ 41.9k<br><sub>2026-12-05</sub> |
 | **[Vercel Agent Skills](https://github.com/vercel-labs/agent-skills)** `Official` | `Skill` | Official Vercel collection of agent skills covering React best practices, web design guidelines, and deployment. | `Universal` | — | ⭐ 35.5k<br><sub>2026-11-20</sub> |
 
-_Showing top 20 of 207 entries. Browse full lists in [Plugins](docs/plugins.md) · [Skills](docs/skills.md) · [MCP & Connectors](docs/mcp.md) · [Subagents](docs/subagents.md) · [Rules & Config](docs/configuration.md) · [Commands](docs/commands.md) · [Templates](docs/templates.md) · [Automation & Hooks](docs/automation.md) · [Extension Tooling](docs/tools.md) · [By Agent](docs/by-agent.md)._
+_Showing top 20 of 208 entries. Browse full lists in [Plugins](docs/plugins.md) · [Skills](docs/skills.md) · [MCP & Connectors](docs/mcp.md) · [Subagents](docs/subagents.md) · [Rules & Config](docs/configuration.md) · [Commands](docs/commands.md) · [Templates](docs/templates.md) · [Automation & Hooks](docs/automation.md) · [Extension Tooling](docs/tools.md) · [By Agent](docs/by-agent.md)._
 
 ## Coding & Engineering
 
@@ -298,7 +298,7 @@ _Writing, SEO, social media publishing, video/audio production, and growth workf
 | **[Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer)** `Official` | `Plugin` | MIT-licensed Claude Code plugin with 12 skills, 5 agents, and 3 commands for SEO, AEO, and GEO audits, schema, and content planning. | `Claude Code` | — | ⭐ 80<br><sub>2026-12-03</sub> |
 | **[Bria AI Image Skill](https://github.com/Bria-AI/bria-skill)** `Official` | `Skill` | Generate, edit, and remove image backgrounds via the Bria.ai API with natural-language edits and transparent PNGs. | `Claude Code` `Universal` | — | ⭐ 76<br><sub>2026-11-30</sub> |
 
-_Showing top 20 of 249 entries. Browse full lists in [Plugins](docs/plugins.md) · [Skills](docs/skills.md) · [MCP & Connectors](docs/mcp.md) · [Subagents](docs/subagents.md) · [Rules & Config](docs/configuration.md) · [Commands](docs/commands.md) · [Templates](docs/templates.md) · [Automation & Hooks](docs/automation.md) · [Extension Tooling](docs/tools.md) · [By Agent](docs/by-agent.md)._
+_Showing top 20 of 250 entries. Browse full lists in [Plugins](docs/plugins.md) · [Skills](docs/skills.md) · [MCP & Connectors](docs/mcp.md) · [Subagents](docs/subagents.md) · [Rules & Config](docs/configuration.md) · [Commands](docs/commands.md) · [Templates](docs/templates.md) · [Automation & Hooks](docs/automation.md) · [Extension Tooling](docs/tools.md) · [By Agent](docs/by-agent.md)._
 
 ## Security & Compliance
 
