@@ -18,7 +18,7 @@ Claude Code 插件是可安装的扩展包，可将 Skills、斜杠命令、Suba
 
 ## 快速入口
 
-- [Plugins（复合插件） (378)](docs/plugins.zh.md) · [Skills（技能包） (1048)](docs/skills.zh.md) · [MCP / Connectors (149)](docs/mcp.zh.md) · [Subagents（子代理） (66)](docs/subagents.zh.md) · [规则与配置 (6)](docs/configuration.zh.md) · [斜杠命令 (5)](docs/commands.zh.md) · [项目模板 (4)](docs/templates.zh.md) · [自动化与 Hooks (6)](docs/automation.zh.md) · [扩展管理工具 (135)](docs/tools.zh.md) · [按工具浏览](docs/by-agent.zh.md) · [最佳实践 (51)](docs/guides.zh.md)
+- [Plugins（复合插件） (378)](docs/plugins.zh.md) · [Skills（技能包） (1048)](docs/skills.zh.md) · [MCP / Connectors (150)](docs/mcp.zh.md) · [Subagents（子代理） (66)](docs/subagents.zh.md) · [规则与配置 (6)](docs/configuration.zh.md) · [斜杠命令 (5)](docs/commands.zh.md) · [项目模板 (4)](docs/templates.zh.md) · [自动化与 Hooks (6)](docs/automation.zh.md) · [扩展管理工具 (135)](docs/tools.zh.md) · [按工具浏览](docs/by-agent.zh.md) · [最佳实践 (51)](docs/guides.zh.md)
 
 <details>
 <summary>常见工具插件安装速查</summary>
@@ -59,13 +59,13 @@ Claude Code 插件是可安装的扩展包，可将 Skills、斜杠命令、Suba
 
 ## 按场景目录
 
-- [官方与精选 (208)](#官方与精选)
+- [官方与精选 (209)](#官方与精选)
 - [编码与工程 (201)](#编码与工程) — 代码开发、重构、测试、调试、代码审查与 Git 工作流。
 - [前端与设计 (165)](#前端与设计) — UI 开发、设计系统、浏览器自动化、视觉审查与 Figma 集成。
 - [云与运维 (52)](#云与运维) — 部署、容器、可观测性、数据库与云平台集成。
 - [编排与多代理协作 (178)](#编排与多代理协作) — 多 Agent 协同、规划流水线、记忆层与工作流编排。
 - [数据、研究与知识 (151)](#数据研究与知识) — 联网检索、文档处理、数据分析、学术研究与知识库。
-- [效率与协作 (171)](#效率与协作) — 文档、项目管理、日历、即时通讯与日常办公协作。
+- [效率与协作 (172)](#效率与协作) — 文档、项目管理、日历、即时通讯与日常办公协作。
 - [内容与营销 (250)](#内容与营销) — 写作、SEO、社媒发布、音视频制作与增长营销。
 - [安全与合规 (49)](#安全与合规) — 漏洞扫描、敏感信息检测、安全护栏与合规审计。
 - [插件市场与开发工具 (55)](#插件市场与开发工具) — 插件市场、技能聚合站、跨端安装器与插件开发工具。
@@ -95,7 +95,7 @@ Claude Code 插件是可安装的扩展包，可将 Skills、斜杠命令、Suba
 | **[Awesome GitHub Copilot](https://github.com/github/awesome-copilot)** `官方` | `规则` | GitHub 官方整理的 Copilot 自定义指令、Agent、Skills、Hooks 与提示词合集，并在 awesome-copilot.github.com 提供可搜索目录。 | `GitHub Copilot` | — | ⭐ 41.9k<br><sub>2026-12-05</sub> |
 | **[Vercel Agent Skills](https://github.com/vercel-labs/agent-skills)** `官方` | `Skill` | Vercel 官方维护的 Agent 技能集合，涵盖 React 最佳实践、Web 设计规范与部署流程。 | `通用` | — | ⭐ 35.5k<br><sub>2026-11-20</sub> |
 
-_当前仅展示前 20 条（共 208 条）。完整列表请浏览 [Plugins（复合插件）](docs/plugins.zh.md) · [Skills（技能包）](docs/skills.zh.md) · [MCP / Connectors](docs/mcp.zh.md) · [Subagents（子代理）](docs/subagents.zh.md) · [规则与配置](docs/configuration.zh.md) · [斜杠命令](docs/commands.zh.md) · [项目模板](docs/templates.zh.md) · [自动化与 Hooks](docs/automation.zh.md) · [扩展管理工具](docs/tools.zh.md) · [按工具浏览](docs/by-agent.zh.md)。_
+_当前仅展示前 20 条（共 209 条）。完整列表请浏览 [Plugins（复合插件）](docs/plugins.zh.md) · [Skills（技能包）](docs/skills.zh.md) · [MCP / Connectors](docs/mcp.zh.md) · [Subagents（子代理）](docs/subagents.zh.md) · [规则与配置](docs/configuration.zh.md) · [斜杠命令](docs/commands.zh.md) · [项目模板](docs/templates.zh.md) · [自动化与 Hooks](docs/automation.zh.md) · [扩展管理工具](docs/tools.zh.md) · [按工具浏览](docs/by-agent.zh.md)。_
 
 ## 编码与工程
 
@@ -266,10 +266,10 @@ _文档、项目管理、日历、即时通讯与日常办公协作。_
 | **[Enhanciar MCP](https://github.com/enhanciar/enhanciar-mcp)** `官方` | `MCP` | Enhanciar 官方托管 MCP 服务器，基于团队的 Slack、Gmail、Drive、Notion、Jira、Linear 和 GitHub 回答问题并附来源链接，还能起草回复或工单供人审批。<br>`claude mcp add --transport http --scope user enhanciar https://enhanciar.in/enhanciar/mcp/ --header "Authorization: Bearer dh_your_key"` | `通用` | — | ⭐ 1<br><sub>2026-11-12</sub> |
 | **[Eventtia MCP](https://github.com/Eventtia/connect-mcp-server)** `官方` | `MCP` | Eventtia 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于管理活动、参会者、报名、议程、签到与支付。<br>`claude mcp add --transport http eventtia https://connect-mcp.eventtia.com/mcp` | `通用` | 🔴 49/100 | ⭐ 0<br><sub>2026-12-04</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
+| **[ReleasePad](https://github.com/felixmacx/releasepad-mcp-server)** `官方` | `MCP` | ReleasePad 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于起草、发布、安排并分析更新日志帖子。需要 ReleasePad Pro 方案。<br>`claude mcp add --transport http releasepad https://pro.releasepad.io/mcp` | `通用` | 🔴 0/100 | — |
 | **[Career Ops](https://github.com/career-ops-hq/career-ops)** | `Plugin` | 本地运行的 AI 求职辅助插件与工具集，支持岗位匹配评分、ATS 简历定制、面试准备与投递追踪。 | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+2` | — | ⭐ 86.7k<br><sub>2026-12-06</sub> |
-| **[PPT Master](https://github.com/hugohe3/ppt-master)** | `Skill` | 将文档或主题转化为原生 PowerPoint 演示文稿的 Agent 技能，支持图表、动画、配音旁白与自定义模板。 | `通用` | — | ⭐ 82.7k<br><sub>2026-12-06</sub> |
 
-_当前仅展示前 20 条（共 171 条）。完整列表请浏览 [Plugins（复合插件）](docs/plugins.zh.md) · [Skills（技能包）](docs/skills.zh.md) · [MCP / Connectors](docs/mcp.zh.md) · [Subagents（子代理）](docs/subagents.zh.md) · [规则与配置](docs/configuration.zh.md) · [斜杠命令](docs/commands.zh.md) · [项目模板](docs/templates.zh.md) · [自动化与 Hooks](docs/automation.zh.md) · [扩展管理工具](docs/tools.zh.md) · [按工具浏览](docs/by-agent.zh.md)。_
+_当前仅展示前 20 条（共 172 条）。完整列表请浏览 [Plugins（复合插件）](docs/plugins.zh.md) · [Skills（技能包）](docs/skills.zh.md) · [MCP / Connectors](docs/mcp.zh.md) · [Subagents（子代理）](docs/subagents.zh.md) · [规则与配置](docs/configuration.zh.md) · [斜杠命令](docs/commands.zh.md) · [项目模板](docs/templates.zh.md) · [自动化与 Hooks](docs/automation.zh.md) · [扩展管理工具](docs/tools.zh.md) · [按工具浏览](docs/by-agent.zh.md)。_
 
 ## 内容与营销
 

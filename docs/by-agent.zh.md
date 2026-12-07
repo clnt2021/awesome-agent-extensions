@@ -6,7 +6,7 @@
 
 > 🛡️ 安全分由官方 GitHub Actions 使用 [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) 自动扫描生成（满分 100，越高越安全：🟢 80–100 · 🟡 50–79 · 🔴 0–49），不可手动提交。
 
-## 通用 (856)
+## 通用 (857)
 
 最佳实践：[通用 AI Agent 最佳实践 (4)](guides.zh.md#通用-ai-agent-最佳实践)
 
@@ -171,6 +171,7 @@
 | **[Kite](https://github.com/kitedotnew/kite-agent-plugins)** `官方` | `Plugin` | Kite 官方插件（托管 MCP 服务器 + 设计 Skill），让 Agent 在团队实时协作的 Kite 设计画布上绘制可编辑的图层（Frame、文本、组件、自动布局），并可将 Frame 复制为 HTML、React 或 Tailwind。<br>`/plugin marketplace add kitedotnew/kite-agent-plugins` | `Claude Code` `Codex` `Cursor` `通用` | 🔴 49/100 | ⭐ 0<br><sub>2026-11-12</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
 | **[Kling AI Plugin & MCP](https://github.com/klingai-tech/claude-plugin)** `官方` | `Plugin` | 可灵 AI（Kling AI）官方跨端插件，集成提示词分镜技能与 OAuth 2.1 远程 MCP 服务，支持视频生成、生图、动作控制与主体一致性复用。 | `通用` `Claude Code` `Cursor` `Codex` `+2` | 🔴 0/100 | — |
+| **[ReleasePad](https://github.com/felixmacx/releasepad-mcp-server)** `官方` | `MCP` | ReleasePad 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于起草、发布、安排并分析更新日志帖子。需要 ReleasePad Pro 方案。<br>`claude mcp add --transport http releasepad https://pro.releasepad.io/mcp` | `通用` | 🔴 0/100 | — |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 28.9k<br><sub>2026-12-05</sub> |
 | **[AI Research SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs)** | `Skill` | 全面的开源 AI 科研与机器学习工程技能库，覆盖模型微调、RLHF、推理优化与评测实验。 | `通用` `Claude Code` | — | ⭐ 15.0k<br><sub>2026-10-11</sub> |
 | **[Claude Red](https://github.com/SnailSploit/Claude-Red)** | `Skill` | 结构化进攻性安全技能库，以 SKILL.md 形式为 Claude 提供专业红队测试与渗透方法论。 | `Claude Code` `通用` | — | ⭐ 11.9k<br><sub>2026-11-17</sub> |
@@ -869,7 +870,7 @@
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
 
-## Claude Code (1259)
+## Claude Code (1260)
 
 安装参考：`/plugin install <owner>/<repo>`
 
@@ -1067,6 +1068,7 @@
 | **[Revenue Scout MCP](https://github.com/akii-technologies/revenue-scout-plugins)** `官方` | `MCP` | 托管式 MCP 连接器，可查看已保存的销售线索及其公开原帖。需使用 Revenue Scout 账户和限定权限的 MCP 密钥。<br>`codex mcp add revenue_scout --url https://revenuescout.ai/api/mcp --bearer-token-env-var REVENUE_SCOUT_API_KEY` | `Claude Code` `Codex` | — | ⭐ 0<br><sub>2026-12-01</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
 | **[Kling AI Plugin & MCP](https://github.com/klingai-tech/claude-plugin)** `官方` | `Plugin` | 可灵 AI（Kling AI）官方跨端插件，集成提示词分镜技能与 OAuth 2.1 远程 MCP 服务，支持视频生成、生图、动作控制与主体一致性复用。 | `通用` `Claude Code` `Cursor` `Codex` `+2` | 🔴 0/100 | — |
+| **[ReleasePad](https://github.com/felixmacx/releasepad-mcp-server)** `官方` | `MCP` | ReleasePad 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于起草、发布、安排并分析更新日志帖子。需要 ReleasePad Pro 方案。<br>`claude mcp add --transport http releasepad https://pro.releasepad.io/mcp` | `通用` | 🔴 0/100 | — |
 | **[Superpowers](https://github.com/obra/superpowers)** | `Plugin` | 面向编码 Agent 的结构化工程工作流插件，内置方案设计、严格 TDD、系统化调试与子代理驱动开发。<br>`/plugin install obra/superpowers` | `Claude Code` `Codex` `Cursor` `OpenCode` | — | ⭐ 333.5k<br><sub>2026-11-28</sub> |
 | **[wshobson/agents](https://github.com/wshobson/agents)** | `Plugin` | 多端模块化插件市场，组合专业子代理、技能与命令，覆盖多语言开发、测试、安全与架构工作流。<br>`/plugin marketplace add wshobson/agents` | `Claude Code` `Codex` `Cursor` `OpenCode` `+2` | — | ⭐ 43.3k<br><sub>2026-12-02</sub> |
 | **[Oh My ClaudeCode](https://github.com/Yeachan-Heo/oh-my-claudecode)** | `Plugin` | 面向团队协作的 Claude Code 多 Agent 编排插件，整合专业子代理、技能、Hooks 与并行执行工作流。 | `Claude Code` | — | ⭐ 41.2k<br><sub>2026-12-06</sub> |
@@ -2137,7 +2139,7 @@
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
 | **[Great CTO](https://github.com/avelikiy/great_cto)** | `Plugin` | 面向全软件生命周期的 Claude Code 插件，内置专家子代理、命令、合规流程与经验沉淀机制。 | `Claude Code` | — | — |
 
-## Codex (1034)
+## Codex (1035)
 
 安装参考：`npx skills add <owner>/<repo>`
 
@@ -2321,6 +2323,7 @@
 | **[Revenue Scout MCP](https://github.com/akii-technologies/revenue-scout-plugins)** `官方` | `MCP` | 托管式 MCP 连接器，可查看已保存的销售线索及其公开原帖。需使用 Revenue Scout 账户和限定权限的 MCP 密钥。<br>`codex mcp add revenue_scout --url https://revenuescout.ai/api/mcp --bearer-token-env-var REVENUE_SCOUT_API_KEY` | `Claude Code` `Codex` | — | ⭐ 0<br><sub>2026-12-01</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
 | **[Kling AI Plugin & MCP](https://github.com/klingai-tech/claude-plugin)** `官方` | `Plugin` | 可灵 AI（Kling AI）官方跨端插件，集成提示词分镜技能与 OAuth 2.1 远程 MCP 服务，支持视频生成、生图、动作控制与主体一致性复用。 | `通用` `Claude Code` `Cursor` `Codex` `+2` | 🔴 0/100 | — |
+| **[ReleasePad](https://github.com/felixmacx/releasepad-mcp-server)** `官方` | `MCP` | ReleasePad 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于起草、发布、安排并分析更新日志帖子。需要 ReleasePad Pro 方案。<br>`claude mcp add --transport http releasepad https://pro.releasepad.io/mcp` | `通用` | 🔴 0/100 | — |
 | **[Superpowers](https://github.com/obra/superpowers)** | `Plugin` | 面向编码 Agent 的结构化工程工作流插件，内置方案设计、严格 TDD、系统化调试与子代理驱动开发。<br>`/plugin install obra/superpowers` | `Claude Code` `Codex` `Cursor` `OpenCode` | — | ⭐ 333.5k<br><sub>2026-11-28</sub> |
 | **[wshobson/agents](https://github.com/wshobson/agents)** | `Plugin` | 多端模块化插件市场，组合专业子代理、技能与命令，覆盖多语言开发、测试、安全与架构工作流。<br>`/plugin marketplace add wshobson/agents` | `Claude Code` `Codex` `Cursor` `OpenCode` `+2` | — | ⭐ 43.3k<br><sub>2026-12-02</sub> |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 28.9k<br><sub>2026-12-05</sub> |
@@ -3180,7 +3183,7 @@
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
 
-## Cursor (935)
+## Cursor (936)
 
 最佳实践：[Cursor 最佳实践 (4)](guides.zh.md#cursor-最佳实践)
 
@@ -3357,6 +3360,7 @@
 | **[Kite](https://github.com/kitedotnew/kite-agent-plugins)** `官方` | `Plugin` | Kite 官方插件（托管 MCP 服务器 + 设计 Skill），让 Agent 在团队实时协作的 Kite 设计画布上绘制可编辑的图层（Frame、文本、组件、自动布局），并可将 Frame 复制为 HTML、React 或 Tailwind。<br>`/plugin marketplace add kitedotnew/kite-agent-plugins` | `Claude Code` `Codex` `Cursor` `通用` | 🔴 49/100 | ⭐ 0<br><sub>2026-11-12</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
 | **[Kling AI Plugin & MCP](https://github.com/klingai-tech/claude-plugin)** `官方` | `Plugin` | 可灵 AI（Kling AI）官方跨端插件，集成提示词分镜技能与 OAuth 2.1 远程 MCP 服务，支持视频生成、生图、动作控制与主体一致性复用。 | `通用` `Claude Code` `Cursor` `Codex` `+2` | 🔴 0/100 | — |
+| **[ReleasePad](https://github.com/felixmacx/releasepad-mcp-server)** `官方` | `MCP` | ReleasePad 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于起草、发布、安排并分析更新日志帖子。需要 ReleasePad Pro 方案。<br>`claude mcp add --transport http releasepad https://pro.releasepad.io/mcp` | `通用` | 🔴 0/100 | — |
 | **[Superpowers](https://github.com/obra/superpowers)** | `Plugin` | 面向编码 Agent 的结构化工程工作流插件，内置方案设计、严格 TDD、系统化调试与子代理驱动开发。<br>`/plugin install obra/superpowers` | `Claude Code` `Codex` `Cursor` `OpenCode` | — | ⭐ 333.5k<br><sub>2026-11-28</sub> |
 | **[wshobson/agents](https://github.com/wshobson/agents)** | `Plugin` | 多端模块化插件市场，组合专业子代理、技能与命令，覆盖多语言开发、测试、安全与架构工作流。<br>`/plugin marketplace add wshobson/agents` | `Claude Code` `Codex` `Cursor` `OpenCode` `+2` | — | ⭐ 43.3k<br><sub>2026-12-02</sub> |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 28.9k<br><sub>2026-12-05</sub> |
@@ -4122,7 +4126,7 @@
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
 
-## Gemini CLI (906)
+## Gemini CLI (907)
 
 最佳实践：[Gemini CLI 最佳实践 (3)](guides.zh.md#gemini-cli-最佳实践)
 
@@ -4297,6 +4301,7 @@
 | **[Kite](https://github.com/kitedotnew/kite-agent-plugins)** `官方` | `Plugin` | Kite 官方插件（托管 MCP 服务器 + 设计 Skill），让 Agent 在团队实时协作的 Kite 设计画布上绘制可编辑的图层（Frame、文本、组件、自动布局），并可将 Frame 复制为 HTML、React 或 Tailwind。<br>`/plugin marketplace add kitedotnew/kite-agent-plugins` | `Claude Code` `Codex` `Cursor` `通用` | 🔴 49/100 | ⭐ 0<br><sub>2026-11-12</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
 | **[Kling AI Plugin & MCP](https://github.com/klingai-tech/claude-plugin)** `官方` | `Plugin` | 可灵 AI（Kling AI）官方跨端插件，集成提示词分镜技能与 OAuth 2.1 远程 MCP 服务，支持视频生成、生图、动作控制与主体一致性复用。 | `通用` `Claude Code` `Cursor` `Codex` `+2` | 🔴 0/100 | — |
+| **[ReleasePad](https://github.com/felixmacx/releasepad-mcp-server)** `官方` | `MCP` | ReleasePad 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于起草、发布、安排并分析更新日志帖子。需要 ReleasePad Pro 方案。<br>`claude mcp add --transport http releasepad https://pro.releasepad.io/mcp` | `通用` | 🔴 0/100 | — |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 28.9k<br><sub>2026-12-05</sub> |
 | **[AI Research SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs)** | `Skill` | 全面的开源 AI 科研与机器学习工程技能库，覆盖模型微调、RLHF、推理优化与评测实验。 | `通用` `Claude Code` | — | ⭐ 15.0k<br><sub>2026-10-11</sub> |
 | **[Claude Red](https://github.com/SnailSploit/Claude-Red)** | `Skill` | 结构化进攻性安全技能库，以 SKILL.md 形式为 Claude 提供专业红队测试与渗透方法论。 | `Claude Code` `通用` | — | ⭐ 11.9k<br><sub>2026-11-17</sub> |
@@ -5035,7 +5040,7 @@
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
 
-## OpenCode (895)
+## OpenCode (896)
 
 最佳实践：[OpenCode 最佳实践 (3)](guides.zh.md#opencode-最佳实践)
 
@@ -5205,6 +5210,7 @@
 | **[Kite](https://github.com/kitedotnew/kite-agent-plugins)** `官方` | `Plugin` | Kite 官方插件（托管 MCP 服务器 + 设计 Skill），让 Agent 在团队实时协作的 Kite 设计画布上绘制可编辑的图层（Frame、文本、组件、自动布局），并可将 Frame 复制为 HTML、React 或 Tailwind。<br>`/plugin marketplace add kitedotnew/kite-agent-plugins` | `Claude Code` `Codex` `Cursor` `通用` | 🔴 49/100 | ⭐ 0<br><sub>2026-11-12</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
 | **[Kling AI Plugin & MCP](https://github.com/klingai-tech/claude-plugin)** `官方` | `Plugin` | 可灵 AI（Kling AI）官方跨端插件，集成提示词分镜技能与 OAuth 2.1 远程 MCP 服务，支持视频生成、生图、动作控制与主体一致性复用。 | `通用` `Claude Code` `Cursor` `Codex` `+2` | 🔴 0/100 | — |
+| **[ReleasePad](https://github.com/felixmacx/releasepad-mcp-server)** `官方` | `MCP` | ReleasePad 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于起草、发布、安排并分析更新日志帖子。需要 ReleasePad Pro 方案。<br>`claude mcp add --transport http releasepad https://pro.releasepad.io/mcp` | `通用` | 🔴 0/100 | — |
 | **[Superpowers](https://github.com/obra/superpowers)** | `Plugin` | 面向编码 Agent 的结构化工程工作流插件，内置方案设计、严格 TDD、系统化调试与子代理驱动开发。<br>`/plugin install obra/superpowers` | `Claude Code` `Codex` `Cursor` `OpenCode` | — | ⭐ 333.5k<br><sub>2026-11-28</sub> |
 | **[wshobson/agents](https://github.com/wshobson/agents)** | `Plugin` | 多端模块化插件市场，组合专业子代理、技能与命令，覆盖多语言开发、测试、安全与架构工作流。<br>`/plugin marketplace add wshobson/agents` | `Claude Code` `Codex` `Cursor` `OpenCode` `+2` | — | ⭐ 43.3k<br><sub>2026-12-02</sub> |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 28.9k<br><sub>2026-12-05</sub> |
@@ -5937,7 +5943,7 @@
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
 
-## Antigravity (879)
+## Antigravity (880)
 
 最佳实践：[Antigravity 最佳实践 (4)](guides.zh.md#antigravity-最佳实践)
 
@@ -6103,6 +6109,7 @@
 | **[Kite](https://github.com/kitedotnew/kite-agent-plugins)** `官方` | `Plugin` | Kite 官方插件（托管 MCP 服务器 + 设计 Skill），让 Agent 在团队实时协作的 Kite 设计画布上绘制可编辑的图层（Frame、文本、组件、自动布局），并可将 Frame 复制为 HTML、React 或 Tailwind。<br>`/plugin marketplace add kitedotnew/kite-agent-plugins` | `Claude Code` `Codex` `Cursor` `通用` | 🔴 49/100 | ⭐ 0<br><sub>2026-11-12</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
 | **[Kling AI Plugin & MCP](https://github.com/klingai-tech/claude-plugin)** `官方` | `Plugin` | 可灵 AI（Kling AI）官方跨端插件，集成提示词分镜技能与 OAuth 2.1 远程 MCP 服务，支持视频生成、生图、动作控制与主体一致性复用。 | `通用` `Claude Code` `Cursor` `Codex` `+2` | 🔴 0/100 | — |
+| **[ReleasePad](https://github.com/felixmacx/releasepad-mcp-server)** `官方` | `MCP` | ReleasePad 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于起草、发布、安排并分析更新日志帖子。需要 ReleasePad Pro 方案。<br>`claude mcp add --transport http releasepad https://pro.releasepad.io/mcp` | `通用` | 🔴 0/100 | — |
 | **[wshobson/agents](https://github.com/wshobson/agents)** | `Plugin` | 多端模块化插件市场，组合专业子代理、技能与命令，覆盖多语言开发、测试、安全与架构工作流。<br>`/plugin marketplace add wshobson/agents` | `Claude Code` `Codex` `Cursor` `OpenCode` `+2` | — | ⭐ 43.3k<br><sub>2026-12-02</sub> |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 28.9k<br><sub>2026-12-05</sub> |
 | **[AI Research SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs)** | `Skill` | 全面的开源 AI 科研与机器学习工程技能库，覆盖模型微调、RLHF、推理优化与评测实验。 | `通用` `Claude Code` | — | ⭐ 15.0k<br><sub>2026-10-11</sub> |
@@ -6823,7 +6830,7 @@
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
 
-## GitHub Copilot (884)
+## GitHub Copilot (885)
 
 最佳实践：[GitHub Copilot 最佳实践 (4)](guides.zh.md#github-copilot-最佳实践)
 
@@ -6991,6 +6998,7 @@
 | **[Kite](https://github.com/kitedotnew/kite-agent-plugins)** `官方` | `Plugin` | Kite 官方插件（托管 MCP 服务器 + 设计 Skill），让 Agent 在团队实时协作的 Kite 设计画布上绘制可编辑的图层（Frame、文本、组件、自动布局），并可将 Frame 复制为 HTML、React 或 Tailwind。<br>`/plugin marketplace add kitedotnew/kite-agent-plugins` | `Claude Code` `Codex` `Cursor` `通用` | 🔴 49/100 | ⭐ 0<br><sub>2026-11-12</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
 | **[Kling AI Plugin & MCP](https://github.com/klingai-tech/claude-plugin)** `官方` | `Plugin` | 可灵 AI（Kling AI）官方跨端插件，集成提示词分镜技能与 OAuth 2.1 远程 MCP 服务，支持视频生成、生图、动作控制与主体一致性复用。 | `通用` `Claude Code` `Cursor` `Codex` `+2` | 🔴 0/100 | — |
+| **[ReleasePad](https://github.com/felixmacx/releasepad-mcp-server)** `官方` | `MCP` | ReleasePad 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于起草、发布、安排并分析更新日志帖子。需要 ReleasePad Pro 方案。<br>`claude mcp add --transport http releasepad https://pro.releasepad.io/mcp` | `通用` | 🔴 0/100 | — |
 | **[wshobson/agents](https://github.com/wshobson/agents)** | `Plugin` | 多端模块化插件市场，组合专业子代理、技能与命令，覆盖多语言开发、测试、安全与架构工作流。<br>`/plugin marketplace add wshobson/agents` | `Claude Code` `Codex` `Cursor` `OpenCode` `+2` | — | ⭐ 43.3k<br><sub>2026-12-02</sub> |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 28.9k<br><sub>2026-12-05</sub> |
 | **[AI Research SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs)** | `Skill` | 全面的开源 AI 科研与机器学习工程技能库，覆盖模型微调、RLHF、推理优化与评测实验。 | `通用` `Claude Code` | — | ⭐ 15.0k<br><sub>2026-10-11</sub> |
@@ -7714,7 +7722,7 @@
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
 
-## Windsurf (862)
+## Windsurf (863)
 
 最佳实践：[Windsurf 最佳实践 (4)](guides.zh.md#windsurf-最佳实践)
 
@@ -7880,6 +7888,7 @@
 | **[Kite](https://github.com/kitedotnew/kite-agent-plugins)** `官方` | `Plugin` | Kite 官方插件（托管 MCP 服务器 + 设计 Skill），让 Agent 在团队实时协作的 Kite 设计画布上绘制可编辑的图层（Frame、文本、组件、自动布局），并可将 Frame 复制为 HTML、React 或 Tailwind。<br>`/plugin marketplace add kitedotnew/kite-agent-plugins` | `Claude Code` `Codex` `Cursor` `通用` | 🔴 49/100 | ⭐ 0<br><sub>2026-11-12</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
 | **[Kling AI Plugin & MCP](https://github.com/klingai-tech/claude-plugin)** `官方` | `Plugin` | 可灵 AI（Kling AI）官方跨端插件，集成提示词分镜技能与 OAuth 2.1 远程 MCP 服务，支持视频生成、生图、动作控制与主体一致性复用。 | `通用` `Claude Code` `Cursor` `Codex` `+2` | 🔴 0/100 | — |
+| **[ReleasePad](https://github.com/felixmacx/releasepad-mcp-server)** `官方` | `MCP` | ReleasePad 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于起草、发布、安排并分析更新日志帖子。需要 ReleasePad Pro 方案。<br>`claude mcp add --transport http releasepad https://pro.releasepad.io/mcp` | `通用` | 🔴 0/100 | — |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 28.9k<br><sub>2026-12-05</sub> |
 | **[AI Research SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs)** | `Skill` | 全面的开源 AI 科研与机器学习工程技能库，覆盖模型微调、RLHF、推理优化与评测实验。 | `通用` `Claude Code` | — | ⭐ 15.0k<br><sub>2026-10-11</sub> |
 | **[Claude Red](https://github.com/SnailSploit/Claude-Red)** | `Skill` | 结构化进攻性安全技能库，以 SKILL.md 形式为 Claude 提供专业红队测试与渗透方法论。 | `Claude Code` `通用` | — | ⭐ 11.9k<br><sub>2026-11-17</sub> |
@@ -8583,7 +8592,7 @@
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
 
-## DeepSeek Harness (871)
+## DeepSeek Harness (872)
 
 最佳实践：[DeepSeek Harness 最佳实践 (3)](guides.zh.md#deepseek-harness-最佳实践)
 
@@ -8748,6 +8757,7 @@
 | **[Kite](https://github.com/kitedotnew/kite-agent-plugins)** `官方` | `Plugin` | Kite 官方插件（托管 MCP 服务器 + 设计 Skill），让 Agent 在团队实时协作的 Kite 设计画布上绘制可编辑的图层（Frame、文本、组件、自动布局），并可将 Frame 复制为 HTML、React 或 Tailwind。<br>`/plugin marketplace add kitedotnew/kite-agent-plugins` | `Claude Code` `Codex` `Cursor` `通用` | 🔴 49/100 | ⭐ 0<br><sub>2026-11-12</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
 | **[Kling AI Plugin & MCP](https://github.com/klingai-tech/claude-plugin)** `官方` | `Plugin` | 可灵 AI（Kling AI）官方跨端插件，集成提示词分镜技能与 OAuth 2.1 远程 MCP 服务，支持视频生成、生图、动作控制与主体一致性复用。 | `通用` `Claude Code` `Cursor` `Codex` `+2` | 🔴 0/100 | — |
+| **[ReleasePad](https://github.com/felixmacx/releasepad-mcp-server)** `官方` | `MCP` | ReleasePad 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于起草、发布、安排并分析更新日志帖子。需要 ReleasePad Pro 方案。<br>`claude mcp add --transport http releasepad https://pro.releasepad.io/mcp` | `通用` | 🔴 0/100 | — |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 28.9k<br><sub>2026-12-05</sub> |
 | **[AI Research SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs)** | `Skill` | 全面的开源 AI 科研与机器学习工程技能库，覆盖模型微调、RLHF、推理优化与评测实验。 | `通用` `Claude Code` | — | ⭐ 15.0k<br><sub>2026-10-11</sub> |
 | **[Claude Red](https://github.com/SnailSploit/Claude-Red)** | `Skill` | 结构化进攻性安全技能库，以 SKILL.md 形式为 Claude 提供专业红队测试与渗透方法论。 | `Claude Code` `通用` | — | ⭐ 11.9k<br><sub>2026-11-17</sub> |
@@ -9461,7 +9471,7 @@
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
 
-## Kiro (856)
+## Kiro (857)
 
 最佳实践：[Kiro 最佳实践 (5)](guides.zh.md#kiro-最佳实践)
 
@@ -9626,6 +9636,7 @@
 | **[Kite](https://github.com/kitedotnew/kite-agent-plugins)** `官方` | `Plugin` | Kite 官方插件（托管 MCP 服务器 + 设计 Skill），让 Agent 在团队实时协作的 Kite 设计画布上绘制可编辑的图层（Frame、文本、组件、自动布局），并可将 Frame 复制为 HTML、React 或 Tailwind。<br>`/plugin marketplace add kitedotnew/kite-agent-plugins` | `Claude Code` `Codex` `Cursor` `通用` | 🔴 49/100 | ⭐ 0<br><sub>2026-11-12</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
 | **[Kling AI Plugin & MCP](https://github.com/klingai-tech/claude-plugin)** `官方` | `Plugin` | 可灵 AI（Kling AI）官方跨端插件，集成提示词分镜技能与 OAuth 2.1 远程 MCP 服务，支持视频生成、生图、动作控制与主体一致性复用。 | `通用` `Claude Code` `Cursor` `Codex` `+2` | 🔴 0/100 | — |
+| **[ReleasePad](https://github.com/felixmacx/releasepad-mcp-server)** `官方` | `MCP` | ReleasePad 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于起草、发布、安排并分析更新日志帖子。需要 ReleasePad Pro 方案。<br>`claude mcp add --transport http releasepad https://pro.releasepad.io/mcp` | `通用` | 🔴 0/100 | — |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 28.9k<br><sub>2026-12-05</sub> |
 | **[AI Research SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs)** | `Skill` | 全面的开源 AI 科研与机器学习工程技能库，覆盖模型微调、RLHF、推理优化与评测实验。 | `通用` `Claude Code` | — | ⭐ 15.0k<br><sub>2026-10-11</sub> |
 | **[Claude Red](https://github.com/SnailSploit/Claude-Red)** | `Skill` | 结构化进攻性安全技能库，以 SKILL.md 形式为 Claude 提供专业红队测试与渗透方法论。 | `Claude Code` `通用` | — | ⭐ 11.9k<br><sub>2026-11-17</sub> |
@@ -10324,7 +10335,7 @@
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
 
-## Cline (856)
+## Cline (857)
 
 最佳实践：[Cline 最佳实践 (4)](guides.zh.md#cline-最佳实践)
 
@@ -10489,6 +10500,7 @@
 | **[Kite](https://github.com/kitedotnew/kite-agent-plugins)** `官方` | `Plugin` | Kite 官方插件（托管 MCP 服务器 + 设计 Skill），让 Agent 在团队实时协作的 Kite 设计画布上绘制可编辑的图层（Frame、文本、组件、自动布局），并可将 Frame 复制为 HTML、React 或 Tailwind。<br>`/plugin marketplace add kitedotnew/kite-agent-plugins` | `Claude Code` `Codex` `Cursor` `通用` | 🔴 49/100 | ⭐ 0<br><sub>2026-11-12</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
 | **[Kling AI Plugin & MCP](https://github.com/klingai-tech/claude-plugin)** `官方` | `Plugin` | 可灵 AI（Kling AI）官方跨端插件，集成提示词分镜技能与 OAuth 2.1 远程 MCP 服务，支持视频生成、生图、动作控制与主体一致性复用。 | `通用` `Claude Code` `Cursor` `Codex` `+2` | 🔴 0/100 | — |
+| **[ReleasePad](https://github.com/felixmacx/releasepad-mcp-server)** `官方` | `MCP` | ReleasePad 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于起草、发布、安排并分析更新日志帖子。需要 ReleasePad Pro 方案。<br>`claude mcp add --transport http releasepad https://pro.releasepad.io/mcp` | `通用` | 🔴 0/100 | — |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 28.9k<br><sub>2026-12-05</sub> |
 | **[AI Research SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs)** | `Skill` | 全面的开源 AI 科研与机器学习工程技能库，覆盖模型微调、RLHF、推理优化与评测实验。 | `通用` `Claude Code` | — | ⭐ 15.0k<br><sub>2026-10-11</sub> |
 | **[Claude Red](https://github.com/SnailSploit/Claude-Red)** | `Skill` | 结构化进攻性安全技能库，以 SKILL.md 形式为 Claude 提供专业红队测试与渗透方法论。 | `Claude Code` `通用` | — | ⭐ 11.9k<br><sub>2026-11-17</sub> |
@@ -11187,7 +11199,7 @@
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
 
-## Pi (857)
+## Pi (858)
 
 最佳实践：[Pi 最佳实践 (4)](guides.zh.md#pi-最佳实践)
 
@@ -11353,6 +11365,7 @@
 | **[Kite](https://github.com/kitedotnew/kite-agent-plugins)** `官方` | `Plugin` | Kite 官方插件（托管 MCP 服务器 + 设计 Skill），让 Agent 在团队实时协作的 Kite 设计画布上绘制可编辑的图层（Frame、文本、组件、自动布局），并可将 Frame 复制为 HTML、React 或 Tailwind。<br>`/plugin marketplace add kitedotnew/kite-agent-plugins` | `Claude Code` `Codex` `Cursor` `通用` | 🔴 49/100 | ⭐ 0<br><sub>2026-11-12</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
 | **[Kling AI Plugin & MCP](https://github.com/klingai-tech/claude-plugin)** `官方` | `Plugin` | 可灵 AI（Kling AI）官方跨端插件，集成提示词分镜技能与 OAuth 2.1 远程 MCP 服务，支持视频生成、生图、动作控制与主体一致性复用。 | `通用` `Claude Code` `Cursor` `Codex` `+2` | 🔴 0/100 | — |
+| **[ReleasePad](https://github.com/felixmacx/releasepad-mcp-server)** `官方` | `MCP` | ReleasePad 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于起草、发布、安排并分析更新日志帖子。需要 ReleasePad Pro 方案。<br>`claude mcp add --transport http releasepad https://pro.releasepad.io/mcp` | `通用` | 🔴 0/100 | — |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 28.9k<br><sub>2026-12-05</sub> |
 | **[AI Research SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs)** | `Skill` | 全面的开源 AI 科研与机器学习工程技能库，覆盖模型微调、RLHF、推理优化与评测实验。 | `通用` `Claude Code` | — | ⭐ 15.0k<br><sub>2026-10-11</sub> |
 | **[Claude Red](https://github.com/SnailSploit/Claude-Red)** | `Skill` | 结构化进攻性安全技能库，以 SKILL.md 形式为 Claude 提供专业红队测试与渗透方法论。 | `Claude Code` `通用` | — | ⭐ 11.9k<br><sub>2026-11-17</sub> |
