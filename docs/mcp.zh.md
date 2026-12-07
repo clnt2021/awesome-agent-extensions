@@ -180,6 +180,7 @@
 | **[GoMarble Marketing Agent](https://github.com/gomarble-ai/marketing-agent)** | 面向效果广告团队的营销插件，结合投放分析技能与 OAuth 鉴权 MCP 连接器，覆盖 Meta、Google、TikTok、GA4 与 Shopify。 | `Claude Code` `Codex` | `/plugin marketplace add gomarble-ai/marketing-agent` | — | ⭐ 28<br><sub>2026-11-27</sub> |
 | **[Levea Video MCP](https://github.com/brajendrak00068/agentic-ai-video-production)** | 面向自动化 AI 视频剪辑的远程 MCP 服务，可将自然语言指令或长视频处理为带字幕与智能构图的成片。 | `通用` `Claude Code` | `video` `editing` `captions` | — | ⭐ 11<br><sub>2026-12-06</sub> |
 | **[Starpop](https://github.com/starpopai/plugins)** | 通过 Starpop 托管的 MCP 服务器研究高转化广告，并生成符合品牌调性的 UGC、静态和视频广告、配音与音乐。 | `Claude Code` `Codex` | `claude plugin install starpop --marketplace starpopai/plugins` | — | ⭐ 0<br><sub>2026-12-02</sub> |
+| **[Kunavo MCP](https://github.com/cooldk/kunavo-mcp)** | MIT 许可的 Kunavo MCP 服务，提供图像、视频、音乐任务、任务状态轮询及余额与用量查询；生成调用需要付费 Kunavo API 账户。 | `Claude Code` `Cursor` | `mcp` `image-generation` `video-generation` | 🔴 0/100 | — |
 | **[Sprites Ads MCP Servers](https://github.com/sprites-ai/ads-mcp-servers)** | 覆盖 Google、Meta、LinkedIn、TikTok、Reddit、Microsoft 和 Apple 广告及 SEO 的托管 MCP 服务器，所有改动都先以审批卡片呈现，经你批准后才会执行。 | `Claude Code` `通用` | `/plugin marketplace add sprites-ai/claude-plugins` | 🔴 0/100 | — |
 
 ## 安全与合规

@@ -872,7 +872,7 @@ Best practices: [Best Practices for AI Agents (Universal) (4)](guides.md#best-pr
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | Maintain persistent project memory with a linked wiki, recorded findings, and structured agent handoffs. | `Claude Code` `Universal` | — | — |
 | **[Sprites Ads MCP Servers](https://github.com/sprites-ai/ads-mcp-servers)** | `MCP` | Hosted MCP server for Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads plus SEO, where every change is proposed as an approval card first.<br>`/plugin marketplace add sprites-ai/claude-plugins` | `Claude Code` `Universal` | 🔴 0/100 | — |
 
-## Claude Code (1262)
+## Claude Code (1263)
 
 Install hint: `/plugin install <owner>/<repo>`
 
@@ -2141,6 +2141,7 @@ Best practices: [Best Practices for Claude Code (5)](guides.md#best-practices-fo
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | Pre-implementation spec and PRD reviewer skill that attacks unwritten assumptions, missing states, and policy gaps before engineering begins. | `Universal` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | Maintain persistent project memory with a linked wiki, recorded findings, and structured agent handoffs. | `Claude Code` `Universal` | — | — |
 | **[Great CTO](https://github.com/avelikiy/great_cto)** | `Plugin` | Claude Code SDLC plugin with specialist agents, commands, compliance workflows, and reusable engineering learnings. | `Claude Code` | — | — |
+| **[Kunavo MCP](https://github.com/cooldk/kunavo-mcp)** | `MCP` | MIT MCP server for Kunavo image, video and music tasks, task-status polling, and balance/usage queries; generation requires a paid Kunavo API account. | `Claude Code` `Cursor` | 🔴 0/100 | — |
 | **[Sprites Ads MCP Servers](https://github.com/sprites-ai/ads-mcp-servers)** | `MCP` | Hosted MCP server for Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads plus SEO, where every change is proposed as an approval card first.<br>`/plugin marketplace add sprites-ai/claude-plugins` | `Claude Code` `Universal` | 🔴 0/100 | — |
 
 ## Codex (1037)
@@ -3189,7 +3190,7 @@ Best practices: [Best Practices for Codex (4)](guides.md#best-practices-for-code
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | Maintain persistent project memory with a linked wiki, recorded findings, and structured agent handoffs. | `Claude Code` `Universal` | — | — |
 | **[Sprites Ads MCP Servers](https://github.com/sprites-ai/ads-mcp-servers)** | `MCP` | Hosted MCP server for Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads plus SEO, where every change is proposed as an approval card first.<br>`/plugin marketplace add sprites-ai/claude-plugins` | `Claude Code` `Universal` | 🔴 0/100 | — |
 
-## Cursor (938)
+## Cursor (939)
 
 Best practices: [Best Practices for Cursor (4)](guides.md#best-practices-for-cursor)
 
@@ -4132,6 +4133,7 @@ Best practices: [Best Practices for Cursor (4)](guides.md#best-practices-for-cur
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | Skills and MCP reference for Bitcoin Lightning channel factories, SuperScalar protocol architecture, and Layer 2 scaling reviews. | `Claude Code` `Universal` | — | ⭐ 0<br><sub>2026-03-03</sub> |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | Pre-implementation spec and PRD reviewer skill that attacks unwritten assumptions, missing states, and policy gaps before engineering begins. | `Universal` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | Maintain persistent project memory with a linked wiki, recorded findings, and structured agent handoffs. | `Claude Code` `Universal` | — | — |
+| **[Kunavo MCP](https://github.com/cooldk/kunavo-mcp)** | `MCP` | MIT MCP server for Kunavo image, video and music tasks, task-status polling, and balance/usage queries; generation requires a paid Kunavo API account. | `Claude Code` `Cursor` | 🔴 0/100 | — |
 | **[Sprites Ads MCP Servers](https://github.com/sprites-ai/ads-mcp-servers)** | `MCP` | Hosted MCP server for Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads plus SEO, where every change is proposed as an approval card first.<br>`/plugin marketplace add sprites-ai/claude-plugins` | `Claude Code` `Universal` | 🔴 0/100 | — |
 
 ## Gemini CLI (909)

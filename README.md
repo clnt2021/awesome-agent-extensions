@@ -18,7 +18,7 @@ Browse [all plugins (379)](docs/plugins.md), install one with `/plugin install <
 
 ## Quick Views
 
-- [Plugins (379)](docs/plugins.md) · [Skills (1049)](docs/skills.md) · [MCP & Connectors (152)](docs/mcp.md) · [Subagents (66)](docs/subagents.md) · [Rules & Config (6)](docs/configuration.md) · [Commands (5)](docs/commands.md) · [Templates (4)](docs/templates.md) · [Automation & Hooks (6)](docs/automation.md) · [Extension Tooling (135)](docs/tools.md) · [Browse by Agent](docs/by-agent.md) · [Best Practices (51)](docs/guides.md)
+- [Plugins (379)](docs/plugins.md) · [Skills (1049)](docs/skills.md) · [MCP & Connectors (153)](docs/mcp.md) · [Subagents (66)](docs/subagents.md) · [Rules & Config (6)](docs/configuration.md) · [Commands (5)](docs/commands.md) · [Templates (4)](docs/templates.md) · [Automation & Hooks (6)](docs/automation.md) · [Extension Tooling (135)](docs/tools.md) · [Browse by Agent](docs/by-agent.md) · [Best Practices (51)](docs/guides.md)
 
 <details>
 <summary>Quick Install Cheatsheet</summary>
@@ -66,7 +66,7 @@ Every scannable **Skill, Plugin, MCP server, and Subagent** across these support
 - [Agent Orchestration & Workflows (178)](#agent-orchestration-workflows) — Multi-agent coordination, planning pipelines, memory layers, and workflow automation.
 - [Data, Research & Knowledge (151)](#data-research-knowledge) — Web search, document processing, data analysis, academic research, and knowledge bases.
 - [Productivity & Collaboration (172)](#productivity-collaboration) — Docs, issue trackers, calendars, messaging platforms, and daily office workflows.
-- [Content & Marketing (252)](#content-marketing) — Writing, SEO, social media publishing, video/audio production, and growth workflows.
+- [Content & Marketing (253)](#content-marketing) — Writing, SEO, social media publishing, video/audio production, and growth workflows.
 - [Security & Compliance (49)](#security-compliance) — Vulnerability scanning, secret detection, guardrails, and compliance checks.
 - [Marketplaces, Specs & Tooling (55)](#marketplaces-specs-tooling) — Plugin marketplaces, skill registries, cross-agent installers, and authoring SDKs.
 
@@ -298,7 +298,7 @@ _Writing, SEO, social media publishing, video/audio production, and growth workf
 | **[Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer)** `Official` | `Plugin` | MIT-licensed Claude Code plugin with 12 skills, 5 agents, and 3 commands for SEO, AEO, and GEO audits, schema, and content planning. | `Claude Code` | — | ⭐ 80<br><sub>2026-12-03</sub> |
 | **[Bria AI Image Skill](https://github.com/Bria-AI/bria-skill)** `Official` | `Skill` | Generate, edit, and remove image backgrounds via the Bria.ai API with natural-language edits and transparent PNGs. | `Claude Code` `Universal` | — | ⭐ 76<br><sub>2026-11-30</sub> |
 
-_Showing top 20 of 252 entries. Browse full lists in [Plugins](docs/plugins.md) · [Skills](docs/skills.md) · [MCP & Connectors](docs/mcp.md) · [Subagents](docs/subagents.md) · [Rules & Config](docs/configuration.md) · [Commands](docs/commands.md) · [Templates](docs/templates.md) · [Automation & Hooks](docs/automation.md) · [Extension Tooling](docs/tools.md) · [By Agent](docs/by-agent.md)._
+_Showing top 20 of 253 entries. Browse full lists in [Plugins](docs/plugins.md) · [Skills](docs/skills.md) · [MCP & Connectors](docs/mcp.md) · [Subagents](docs/subagents.md) · [Rules & Config](docs/configuration.md) · [Commands](docs/commands.md) · [Templates](docs/templates.md) · [Automation & Hooks](docs/automation.md) · [Extension Tooling](docs/tools.md) · [By Agent](docs/by-agent.md)._
 
 ## Security & Compliance
 

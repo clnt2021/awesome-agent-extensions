@@ -872,7 +872,7 @@
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
 | **[Sprites Ads MCP Servers](https://github.com/sprites-ai/ads-mcp-servers)** | `MCP` | 覆盖 Google、Meta、LinkedIn、TikTok、Reddit、Microsoft 和 Apple 广告及 SEO 的托管 MCP 服务器，所有改动都先以审批卡片呈现，经你批准后才会执行。<br>`/plugin marketplace add sprites-ai/claude-plugins` | `Claude Code` `通用` | 🔴 0/100 | — |
 
-## Claude Code (1262)
+## Claude Code (1263)
 
 安装参考：`/plugin install <owner>/<repo>`
 
@@ -2141,6 +2141,7 @@
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
 | **[Great CTO](https://github.com/avelikiy/great_cto)** | `Plugin` | 面向全软件生命周期的 Claude Code 插件，内置专家子代理、命令、合规流程与经验沉淀机制。 | `Claude Code` | — | — |
+| **[Kunavo MCP](https://github.com/cooldk/kunavo-mcp)** | `MCP` | MIT 许可的 Kunavo MCP 服务，提供图像、视频、音乐任务、任务状态轮询及余额与用量查询；生成调用需要付费 Kunavo API 账户。 | `Claude Code` `Cursor` | 🔴 0/100 | — |
 | **[Sprites Ads MCP Servers](https://github.com/sprites-ai/ads-mcp-servers)** | `MCP` | 覆盖 Google、Meta、LinkedIn、TikTok、Reddit、Microsoft 和 Apple 广告及 SEO 的托管 MCP 服务器，所有改动都先以审批卡片呈现，经你批准后才会执行。<br>`/plugin marketplace add sprites-ai/claude-plugins` | `Claude Code` `通用` | 🔴 0/100 | — |
 
 ## Codex (1037)
@@ -3189,7 +3190,7 @@
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
 | **[Sprites Ads MCP Servers](https://github.com/sprites-ai/ads-mcp-servers)** | `MCP` | 覆盖 Google、Meta、LinkedIn、TikTok、Reddit、Microsoft 和 Apple 广告及 SEO 的托管 MCP 服务器，所有改动都先以审批卡片呈现，经你批准后才会执行。<br>`/plugin marketplace add sprites-ai/claude-plugins` | `Claude Code` `通用` | 🔴 0/100 | — |
 
-## Cursor (938)
+## Cursor (939)
 
 最佳实践：[Cursor 最佳实践 (4)](guides.zh.md#cursor-最佳实践)
 
@@ -4132,6 +4133,7 @@
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
+| **[Kunavo MCP](https://github.com/cooldk/kunavo-mcp)** | `MCP` | MIT 许可的 Kunavo MCP 服务，提供图像、视频、音乐任务、任务状态轮询及余额与用量查询；生成调用需要付费 Kunavo API 账户。 | `Claude Code` `Cursor` | 🔴 0/100 | — |
 | **[Sprites Ads MCP Servers](https://github.com/sprites-ai/ads-mcp-servers)** | `MCP` | 覆盖 Google、Meta、LinkedIn、TikTok、Reddit、Microsoft 和 Apple 广告及 SEO 的托管 MCP 服务器，所有改动都先以审批卡片呈现，经你批准后才会执行。<br>`/plugin marketplace add sprites-ai/claude-plugins` | `Claude Code` `通用` | 🔴 0/100 | — |
 
 ## Gemini CLI (909)
