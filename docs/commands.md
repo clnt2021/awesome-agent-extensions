@@ -14,7 +14,7 @@
 | --- | --- | --- | --- | --- | --- |
 | **[Claude Command Suite](https://github.com/qdhenry/Claude-Command-Suite)** | Professional Claude Code slash-command suite with 200+ namespaced commands, plus supporting skills and agents for review, testing, and release workflows. | `Claude Code` | `./install.sh` | — | ⭐ 1.4k<br><sub>2026-03-01</sub> |
 | **[Cursor Commands](https://github.com/hamzafer/cursor-commands)** | Curated Cursor slash commands stored as Markdown in .cursor/commands/, with a Claude Code variant included. | `Cursor` `Claude Code` | `slash-commands` `cursor` `prompts` | — | ⭐ 676<br><sub>2026-11-22</sub> |
-| **[Gemini CLI Custom Commands](https://github.com/palladius/gemini-cli-custom-commands)** | Community Gemini CLI and Antigravity command and skill pack, listed in the official Gemini CLI Extensions directory, covering git, GitHub, GCP, and everyday dev workflows. | `Gemini CLI` `Antigravity` | `gemini extensions install https://github.com/palladius/gemini-cli-custom-commands` | — | ⭐ 45<br><sub>2026-11-09</sub> |
+| **[Gemini CLI Custom Commands](https://github.com/palladius/gemini-cli-custom-commands)** | Community Gemini CLI and Antigravity command and skill pack, listed in the official Gemini CLI Extensions directory, covering git, GitHub, GCP, and everyday dev workflows. | `Gemini CLI` `Antigravity` | `gemini extensions install https://github.com/palladius/gemini-cli-custom-commands` | — | ⭐ 45<br><sub>2026-12-07</sub> |
 
 ## Agent Orchestration & Workflows
 
@@ -26,5 +26,5 @@
 
 | Name | Description | Agents | Install / Tags | Security | Activity |
 | --- | --- | --- | --- | --- | --- |
-| **[Gemini CLI Security Extension](https://github.com/gemini-cli-extensions/security)** `Official` | Official Google Gemini CLI extension adding /security:analyze and /security:scan-deps commands to review code changes and known dependency vulnerabilities. | `Gemini CLI` | `gemini extensions install https://github.com/gemini-cli-extensions/security` | — | ⭐ 794<br><sub>2026-07-25</sub> |
+| **[Gemini CLI Security Extension](https://github.com/gemini-cli-extensions/security)** `Official` | Official Google Gemini CLI extension adding /security:analyze and /security:scan-deps commands to review code changes and known dependency vulnerabilities. | `Gemini CLI` | `gemini extensions install https://github.com/gemini-cli-extensions/security` | — | ⭐ 795<br><sub>2026-07-25</sub> |
 
