@@ -165,6 +165,7 @@
 | **[Microsoft Clarity MCP](https://github.com/microsoft/clarity-mcp-server)** `官方` | 微软官方 Clarity MCP 服务器，用于查询网站用户体验分析、流量指标与行为洞察数据。 | `通用` | `npx -y @microsoft/clarity-mcp-server` | — | ⭐ 149<br><sub>2026-11-17</sub> |
 | **[Revenue Scout MCP](https://github.com/akii-technologies/revenue-scout-plugins)** `官方` | 托管式 MCP 连接器，可查看已保存的销售线索及其公开原帖。需使用 Revenue Scout 账户和限定权限的 MCP 密钥。 | `Claude Code` `Codex` | `codex mcp add revenue_scout --url https://revenuescout.ai/api/mcp --bearer-token-env-var REVENUE_SCOUT_API_KEY` | — | ⭐ 0<br><sub>2026-12-01</sub> |
 | **[Kling AI Plugin & MCP](https://github.com/klingai-tech/claude-plugin)** `官方` | 可灵 AI（Kling AI）官方跨端插件，集成提示词分镜技能与 OAuth 2.1 远程 MCP 服务，支持视频生成、生图、动作控制与主体一致性复用。 | `通用` `Claude Code` `Cursor` `Codex` `+2` | `video-generation` `image-generation` `motion-control` | 🔴 0/100 | — |
+| **[MimikFlow](https://github.com/mohamedalani/mimikflow-mcp)** `官方` | MimikFlow（AI SDR）的官方插件、两个技能与远程 OAuth MCP。处理高意向线索（购买信号、帖子互动者、资料访客），在 LinkedIn、邮件和 WhatsApp 上跟进，查看优先致电对象，审批回复并跟踪已预约会议。付费 SaaS，提供 14 天试用。 | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+2` | `/plugin marketplace add mohamedalani/mimikflow-mcp` | 🔴 0/100 | — |
 | **[Open SEO MCP & Skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills)** | 开源 SEO 与 GEO 技能及 MCP 组合，支持基于真实 GSC/GA4 数据的关键词研究、排名追踪与站点审计。 | `Claude Code` `通用` | `seo` `geo` `gsc` | 🔴 49/100 | ⭐ 11.6k<br><sub>2026-12-03</sub> |
 | **[NotFair SEO & GEO Plugin](https://github.com/nowork-studio/notfair-plugin)** | 融合 SEO、GEO 与 Google Ads 营销技能及实时 MCP 连接器的跨端增长插件。 | `Claude Code` `Gemini CLI` `通用` | `seo` `geo` `google-ads` | — | ⭐ 4.4k<br><sub>2026-12-01</sub> |
 | **[Claude Video Vision](https://github.com/jordanrendric/claude-video-vision)** | 结合 FFmpeg 抽帧与多模态音频分析的插件，赋予 Claude Code 观看与深度理解视频文件的能力。 | `Claude Code` | `video-analysis` `ffmpeg` `multimodal` | — | ⭐ 1.6k<br><sub>2026-10-14</sub> |
@@ -179,6 +180,7 @@
 | **[GoMarble Marketing Agent](https://github.com/gomarble-ai/marketing-agent)** | 面向效果广告团队的营销插件，结合投放分析技能与 OAuth 鉴权 MCP 连接器，覆盖 Meta、Google、TikTok、GA4 与 Shopify。 | `Claude Code` `Codex` | `/plugin marketplace add gomarble-ai/marketing-agent` | — | ⭐ 28<br><sub>2026-11-27</sub> |
 | **[Levea Video MCP](https://github.com/brajendrak00068/agentic-ai-video-production)** | 面向自动化 AI 视频剪辑的远程 MCP 服务，可将自然语言指令或长视频处理为带字幕与智能构图的成片。 | `通用` `Claude Code` | `video` `editing` `captions` | — | ⭐ 11<br><sub>2026-12-06</sub> |
 | **[Starpop](https://github.com/starpopai/plugins)** | 通过 Starpop 托管的 MCP 服务器研究高转化广告，并生成符合品牌调性的 UGC、静态和视频广告、配音与音乐。 | `Claude Code` `Codex` | `claude plugin install starpop --marketplace starpopai/plugins` | — | ⭐ 0<br><sub>2026-12-02</sub> |
+| **[Sprites Ads MCP Servers](https://github.com/sprites-ai/ads-mcp-servers)** | 覆盖 Google、Meta、LinkedIn、TikTok、Reddit、Microsoft 和 Apple 广告及 SEO 的托管 MCP 服务器，所有改动都先以审批卡片呈现，经你批准后才会执行。 | `Claude Code` `通用` | `/plugin marketplace add sprites-ai/claude-plugins` | — | — |
 
 ## 安全与合规
 
