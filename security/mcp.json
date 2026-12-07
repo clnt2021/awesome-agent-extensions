@@ -46,5 +46,17 @@
     "scanner": "NVIDIA/SkillSpector",
     "scanner_version": "2.13.7",
     "mode": "static"
+  },
+  "sprites-ai/ads-mcp-servers": {
+    "score": 0,
+    "risk_score": 100,
+    "severity": "CRITICAL",
+    "recommendation": "DO_NOT_INSTALL",
+    "findings": 0,
+    "pushed_at": null,
+    "scanned_at": "2026-12-07",
+    "scanner": "NVIDIA/SkillSpector",
+    "scanner_version": "2.13.9",
+    "mode": "static"
   }
 }

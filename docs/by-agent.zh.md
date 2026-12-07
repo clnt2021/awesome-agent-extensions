@@ -171,7 +171,7 @@
 | **[Kite](https://github.com/kitedotnew/kite-agent-plugins)** `官方` | `Plugin` | Kite 官方插件（托管 MCP 服务器 + 设计 Skill），让 Agent 在团队实时协作的 Kite 设计画布上绘制可编辑的图层（Frame、文本、组件、自动布局），并可将 Frame 复制为 HTML、React 或 Tailwind。<br>`/plugin marketplace add kitedotnew/kite-agent-plugins` | `Claude Code` `Codex` `Cursor` `通用` | 🔴 49/100 | ⭐ 0<br><sub>2026-11-12</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
 | **[Kling AI Plugin & MCP](https://github.com/klingai-tech/claude-plugin)** `官方` | `Plugin` | 可灵 AI（Kling AI）官方跨端插件，集成提示词分镜技能与 OAuth 2.1 远程 MCP 服务，支持视频生成、生图、动作控制与主体一致性复用。 | `通用` `Claude Code` `Cursor` `Codex` `+2` | 🔴 0/100 | — |
-| **[MimikFlow](https://github.com/mohamedalani/mimikflow-mcp)** `官方` | `Plugin` | MimikFlow（AI SDR）的官方插件、两个技能与远程 OAuth MCP。处理高意向线索（购买信号、帖子互动者、资料访客），在 LinkedIn、邮件和 WhatsApp 上跟进，查看优先致电对象，审批回复并跟踪已预约会议。付费 SaaS，提供 14 天试用。<br>`/plugin marketplace add mohamedalani/mimikflow-mcp` | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+2` | 🔴 0/100 | — |
+| **[MimikFlow](https://github.com/mohamedalani/mimikflow-mcp)** `官方` | `Plugin` | MimikFlow（AI SDR）的官方插件、两个技能与远程 OAuth MCP。处理高意向线索（购买信号、帖子互动者、资料访客），在 LinkedIn、邮件和 WhatsApp 上跟进，查看优先致电对象，审批回复并跟踪已预约会议。付费 SaaS，提供 14 天试用。<br>`/plugin marketplace add mohamedalani/mimikflow-mcp` | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+2` | — | — |
 | **[ReleasePad](https://github.com/felixmacx/releasepad-mcp-server)** `官方` | `MCP` | ReleasePad 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于起草、发布、安排并分析更新日志帖子。需要 ReleasePad Pro 方案。<br>`claude mcp add --transport http releasepad https://pro.releasepad.io/mcp` | `通用` | 🔴 0/100 | — |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 28.9k<br><sub>2026-12-05</sub> |
 | **[AI Research SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs)** | `Skill` | 全面的开源 AI 科研与机器学习工程技能库，覆盖模型微调、RLHF、推理优化与评测实验。 | `通用` `Claude Code` | — | ⭐ 15.0k<br><sub>2026-10-11</sub> |
@@ -870,7 +870,7 @@
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
-| **[Sprites Ads MCP Servers](https://github.com/sprites-ai/ads-mcp-servers)** | `MCP` | 覆盖 Google、Meta、LinkedIn、TikTok、Reddit、Microsoft 和 Apple 广告及 SEO 的托管 MCP 服务器，所有改动都先以审批卡片呈现，经你批准后才会执行。<br>`/plugin marketplace add sprites-ai/claude-plugins` | `Claude Code` `通用` | — | — |
+| **[Sprites Ads MCP Servers](https://github.com/sprites-ai/ads-mcp-servers)** | `MCP` | 覆盖 Google、Meta、LinkedIn、TikTok、Reddit、Microsoft 和 Apple 广告及 SEO 的托管 MCP 服务器，所有改动都先以审批卡片呈现，经你批准后才会执行。<br>`/plugin marketplace add sprites-ai/claude-plugins` | `Claude Code` `通用` | 🔴 0/100 | — |
 
 ## Claude Code (1262)
 
@@ -1070,7 +1070,7 @@
 | **[Revenue Scout MCP](https://github.com/akii-technologies/revenue-scout-plugins)** `官方` | `MCP` | 托管式 MCP 连接器，可查看已保存的销售线索及其公开原帖。需使用 Revenue Scout 账户和限定权限的 MCP 密钥。<br>`codex mcp add revenue_scout --url https://revenuescout.ai/api/mcp --bearer-token-env-var REVENUE_SCOUT_API_KEY` | `Claude Code` `Codex` | — | ⭐ 0<br><sub>2026-12-01</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
 | **[Kling AI Plugin & MCP](https://github.com/klingai-tech/claude-plugin)** `官方` | `Plugin` | 可灵 AI（Kling AI）官方跨端插件，集成提示词分镜技能与 OAuth 2.1 远程 MCP 服务，支持视频生成、生图、动作控制与主体一致性复用。 | `通用` `Claude Code` `Cursor` `Codex` `+2` | 🔴 0/100 | — |
-| **[MimikFlow](https://github.com/mohamedalani/mimikflow-mcp)** `官方` | `Plugin` | MimikFlow（AI SDR）的官方插件、两个技能与远程 OAuth MCP。处理高意向线索（购买信号、帖子互动者、资料访客），在 LinkedIn、邮件和 WhatsApp 上跟进，查看优先致电对象，审批回复并跟踪已预约会议。付费 SaaS，提供 14 天试用。<br>`/plugin marketplace add mohamedalani/mimikflow-mcp` | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+2` | 🔴 0/100 | — |
+| **[MimikFlow](https://github.com/mohamedalani/mimikflow-mcp)** `官方` | `Plugin` | MimikFlow（AI SDR）的官方插件、两个技能与远程 OAuth MCP。处理高意向线索（购买信号、帖子互动者、资料访客），在 LinkedIn、邮件和 WhatsApp 上跟进，查看优先致电对象，审批回复并跟踪已预约会议。付费 SaaS，提供 14 天试用。<br>`/plugin marketplace add mohamedalani/mimikflow-mcp` | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+2` | — | — |
 | **[ReleasePad](https://github.com/felixmacx/releasepad-mcp-server)** `官方` | `MCP` | ReleasePad 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于起草、发布、安排并分析更新日志帖子。需要 ReleasePad Pro 方案。<br>`claude mcp add --transport http releasepad https://pro.releasepad.io/mcp` | `通用` | 🔴 0/100 | — |
 | **[Superpowers](https://github.com/obra/superpowers)** | `Plugin` | 面向编码 Agent 的结构化工程工作流插件，内置方案设计、严格 TDD、系统化调试与子代理驱动开发。<br>`/plugin install obra/superpowers` | `Claude Code` `Codex` `Cursor` `OpenCode` | — | ⭐ 333.5k<br><sub>2026-11-28</sub> |
 | **[wshobson/agents](https://github.com/wshobson/agents)** | `Plugin` | 多端模块化插件市场，组合专业子代理、技能与命令，覆盖多语言开发、测试、安全与架构工作流。<br>`/plugin marketplace add wshobson/agents` | `Claude Code` `Codex` `Cursor` `OpenCode` `+2` | — | ⭐ 43.3k<br><sub>2026-12-02</sub> |
@@ -2141,7 +2141,7 @@
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
 | **[Great CTO](https://github.com/avelikiy/great_cto)** | `Plugin` | 面向全软件生命周期的 Claude Code 插件，内置专家子代理、命令、合规流程与经验沉淀机制。 | `Claude Code` | — | — |
-| **[Sprites Ads MCP Servers](https://github.com/sprites-ai/ads-mcp-servers)** | `MCP` | 覆盖 Google、Meta、LinkedIn、TikTok、Reddit、Microsoft 和 Apple 广告及 SEO 的托管 MCP 服务器，所有改动都先以审批卡片呈现，经你批准后才会执行。<br>`/plugin marketplace add sprites-ai/claude-plugins` | `Claude Code` `通用` | — | — |
+| **[Sprites Ads MCP Servers](https://github.com/sprites-ai/ads-mcp-servers)** | `MCP` | 覆盖 Google、Meta、LinkedIn、TikTok、Reddit、Microsoft 和 Apple 广告及 SEO 的托管 MCP 服务器，所有改动都先以审批卡片呈现，经你批准后才会执行。<br>`/plugin marketplace add sprites-ai/claude-plugins` | `Claude Code` `通用` | 🔴 0/100 | — |
 
 ## Codex (1037)
 
@@ -2327,7 +2327,7 @@
 | **[Revenue Scout MCP](https://github.com/akii-technologies/revenue-scout-plugins)** `官方` | `MCP` | 托管式 MCP 连接器，可查看已保存的销售线索及其公开原帖。需使用 Revenue Scout 账户和限定权限的 MCP 密钥。<br>`codex mcp add revenue_scout --url https://revenuescout.ai/api/mcp --bearer-token-env-var REVENUE_SCOUT_API_KEY` | `Claude Code` `Codex` | — | ⭐ 0<br><sub>2026-12-01</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
 | **[Kling AI Plugin & MCP](https://github.com/klingai-tech/claude-plugin)** `官方` | `Plugin` | 可灵 AI（Kling AI）官方跨端插件，集成提示词分镜技能与 OAuth 2.1 远程 MCP 服务，支持视频生成、生图、动作控制与主体一致性复用。 | `通用` `Claude Code` `Cursor` `Codex` `+2` | 🔴 0/100 | — |
-| **[MimikFlow](https://github.com/mohamedalani/mimikflow-mcp)** `官方` | `Plugin` | MimikFlow（AI SDR）的官方插件、两个技能与远程 OAuth MCP。处理高意向线索（购买信号、帖子互动者、资料访客），在 LinkedIn、邮件和 WhatsApp 上跟进，查看优先致电对象，审批回复并跟踪已预约会议。付费 SaaS，提供 14 天试用。<br>`/plugin marketplace add mohamedalani/mimikflow-mcp` | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+2` | 🔴 0/100 | — |
+| **[MimikFlow](https://github.com/mohamedalani/mimikflow-mcp)** `官方` | `Plugin` | MimikFlow（AI SDR）的官方插件、两个技能与远程 OAuth MCP。处理高意向线索（购买信号、帖子互动者、资料访客），在 LinkedIn、邮件和 WhatsApp 上跟进，查看优先致电对象，审批回复并跟踪已预约会议。付费 SaaS，提供 14 天试用。<br>`/plugin marketplace add mohamedalani/mimikflow-mcp` | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+2` | — | — |
 | **[ReleasePad](https://github.com/felixmacx/releasepad-mcp-server)** `官方` | `MCP` | ReleasePad 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于起草、发布、安排并分析更新日志帖子。需要 ReleasePad Pro 方案。<br>`claude mcp add --transport http releasepad https://pro.releasepad.io/mcp` | `通用` | 🔴 0/100 | — |
 | **[Superpowers](https://github.com/obra/superpowers)** | `Plugin` | 面向编码 Agent 的结构化工程工作流插件，内置方案设计、严格 TDD、系统化调试与子代理驱动开发。<br>`/plugin install obra/superpowers` | `Claude Code` `Codex` `Cursor` `OpenCode` | — | ⭐ 333.5k<br><sub>2026-11-28</sub> |
 | **[wshobson/agents](https://github.com/wshobson/agents)** | `Plugin` | 多端模块化插件市场，组合专业子代理、技能与命令，覆盖多语言开发、测试、安全与架构工作流。<br>`/plugin marketplace add wshobson/agents` | `Claude Code` `Codex` `Cursor` `OpenCode` `+2` | — | ⭐ 43.3k<br><sub>2026-12-02</sub> |
@@ -3187,7 +3187,7 @@
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
-| **[Sprites Ads MCP Servers](https://github.com/sprites-ai/ads-mcp-servers)** | `MCP` | 覆盖 Google、Meta、LinkedIn、TikTok、Reddit、Microsoft 和 Apple 广告及 SEO 的托管 MCP 服务器，所有改动都先以审批卡片呈现，经你批准后才会执行。<br>`/plugin marketplace add sprites-ai/claude-plugins` | `Claude Code` `通用` | — | — |
+| **[Sprites Ads MCP Servers](https://github.com/sprites-ai/ads-mcp-servers)** | `MCP` | 覆盖 Google、Meta、LinkedIn、TikTok、Reddit、Microsoft 和 Apple 广告及 SEO 的托管 MCP 服务器，所有改动都先以审批卡片呈现，经你批准后才会执行。<br>`/plugin marketplace add sprites-ai/claude-plugins` | `Claude Code` `通用` | 🔴 0/100 | — |
 
 ## Cursor (938)
 
@@ -3366,7 +3366,7 @@
 | **[Kite](https://github.com/kitedotnew/kite-agent-plugins)** `官方` | `Plugin` | Kite 官方插件（托管 MCP 服务器 + 设计 Skill），让 Agent 在团队实时协作的 Kite 设计画布上绘制可编辑的图层（Frame、文本、组件、自动布局），并可将 Frame 复制为 HTML、React 或 Tailwind。<br>`/plugin marketplace add kitedotnew/kite-agent-plugins` | `Claude Code` `Codex` `Cursor` `通用` | 🔴 49/100 | ⭐ 0<br><sub>2026-11-12</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
 | **[Kling AI Plugin & MCP](https://github.com/klingai-tech/claude-plugin)** `官方` | `Plugin` | 可灵 AI（Kling AI）官方跨端插件，集成提示词分镜技能与 OAuth 2.1 远程 MCP 服务，支持视频生成、生图、动作控制与主体一致性复用。 | `通用` `Claude Code` `Cursor` `Codex` `+2` | 🔴 0/100 | — |
-| **[MimikFlow](https://github.com/mohamedalani/mimikflow-mcp)** `官方` | `Plugin` | MimikFlow（AI SDR）的官方插件、两个技能与远程 OAuth MCP。处理高意向线索（购买信号、帖子互动者、资料访客），在 LinkedIn、邮件和 WhatsApp 上跟进，查看优先致电对象，审批回复并跟踪已预约会议。付费 SaaS，提供 14 天试用。<br>`/plugin marketplace add mohamedalani/mimikflow-mcp` | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+2` | 🔴 0/100 | — |
+| **[MimikFlow](https://github.com/mohamedalani/mimikflow-mcp)** `官方` | `Plugin` | MimikFlow（AI SDR）的官方插件、两个技能与远程 OAuth MCP。处理高意向线索（购买信号、帖子互动者、资料访客），在 LinkedIn、邮件和 WhatsApp 上跟进，查看优先致电对象，审批回复并跟踪已预约会议。付费 SaaS，提供 14 天试用。<br>`/plugin marketplace add mohamedalani/mimikflow-mcp` | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+2` | — | — |
 | **[ReleasePad](https://github.com/felixmacx/releasepad-mcp-server)** `官方` | `MCP` | ReleasePad 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于起草、发布、安排并分析更新日志帖子。需要 ReleasePad Pro 方案。<br>`claude mcp add --transport http releasepad https://pro.releasepad.io/mcp` | `通用` | 🔴 0/100 | — |
 | **[Superpowers](https://github.com/obra/superpowers)** | `Plugin` | 面向编码 Agent 的结构化工程工作流插件，内置方案设计、严格 TDD、系统化调试与子代理驱动开发。<br>`/plugin install obra/superpowers` | `Claude Code` `Codex` `Cursor` `OpenCode` | — | ⭐ 333.5k<br><sub>2026-11-28</sub> |
 | **[wshobson/agents](https://github.com/wshobson/agents)** | `Plugin` | 多端模块化插件市场，组合专业子代理、技能与命令，覆盖多语言开发、测试、安全与架构工作流。<br>`/plugin marketplace add wshobson/agents` | `Claude Code` `Codex` `Cursor` `OpenCode` `+2` | — | ⭐ 43.3k<br><sub>2026-12-02</sub> |
@@ -4132,7 +4132,7 @@
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
-| **[Sprites Ads MCP Servers](https://github.com/sprites-ai/ads-mcp-servers)** | `MCP` | 覆盖 Google、Meta、LinkedIn、TikTok、Reddit、Microsoft 和 Apple 广告及 SEO 的托管 MCP 服务器，所有改动都先以审批卡片呈现，经你批准后才会执行。<br>`/plugin marketplace add sprites-ai/claude-plugins` | `Claude Code` `通用` | — | — |
+| **[Sprites Ads MCP Servers](https://github.com/sprites-ai/ads-mcp-servers)** | `MCP` | 覆盖 Google、Meta、LinkedIn、TikTok、Reddit、Microsoft 和 Apple 广告及 SEO 的托管 MCP 服务器，所有改动都先以审批卡片呈现，经你批准后才会执行。<br>`/plugin marketplace add sprites-ai/claude-plugins` | `Claude Code` `通用` | 🔴 0/100 | — |
 
 ## Gemini CLI (909)
 
@@ -4309,7 +4309,7 @@
 | **[Kite](https://github.com/kitedotnew/kite-agent-plugins)** `官方` | `Plugin` | Kite 官方插件（托管 MCP 服务器 + 设计 Skill），让 Agent 在团队实时协作的 Kite 设计画布上绘制可编辑的图层（Frame、文本、组件、自动布局），并可将 Frame 复制为 HTML、React 或 Tailwind。<br>`/plugin marketplace add kitedotnew/kite-agent-plugins` | `Claude Code` `Codex` `Cursor` `通用` | 🔴 49/100 | ⭐ 0<br><sub>2026-11-12</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
 | **[Kling AI Plugin & MCP](https://github.com/klingai-tech/claude-plugin)** `官方` | `Plugin` | 可灵 AI（Kling AI）官方跨端插件，集成提示词分镜技能与 OAuth 2.1 远程 MCP 服务，支持视频生成、生图、动作控制与主体一致性复用。 | `通用` `Claude Code` `Cursor` `Codex` `+2` | 🔴 0/100 | — |
-| **[MimikFlow](https://github.com/mohamedalani/mimikflow-mcp)** `官方` | `Plugin` | MimikFlow（AI SDR）的官方插件、两个技能与远程 OAuth MCP。处理高意向线索（购买信号、帖子互动者、资料访客），在 LinkedIn、邮件和 WhatsApp 上跟进，查看优先致电对象，审批回复并跟踪已预约会议。付费 SaaS，提供 14 天试用。<br>`/plugin marketplace add mohamedalani/mimikflow-mcp` | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+2` | 🔴 0/100 | — |
+| **[MimikFlow](https://github.com/mohamedalani/mimikflow-mcp)** `官方` | `Plugin` | MimikFlow（AI SDR）的官方插件、两个技能与远程 OAuth MCP。处理高意向线索（购买信号、帖子互动者、资料访客），在 LinkedIn、邮件和 WhatsApp 上跟进，查看优先致电对象，审批回复并跟踪已预约会议。付费 SaaS，提供 14 天试用。<br>`/plugin marketplace add mohamedalani/mimikflow-mcp` | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+2` | — | — |
 | **[ReleasePad](https://github.com/felixmacx/releasepad-mcp-server)** `官方` | `MCP` | ReleasePad 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于起草、发布、安排并分析更新日志帖子。需要 ReleasePad Pro 方案。<br>`claude mcp add --transport http releasepad https://pro.releasepad.io/mcp` | `通用` | 🔴 0/100 | — |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 28.9k<br><sub>2026-12-05</sub> |
 | **[AI Research SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs)** | `Skill` | 全面的开源 AI 科研与机器学习工程技能库，覆盖模型微调、RLHF、推理优化与评测实验。 | `通用` `Claude Code` | — | ⭐ 15.0k<br><sub>2026-10-11</sub> |
@@ -5048,7 +5048,7 @@
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
-| **[Sprites Ads MCP Servers](https://github.com/sprites-ai/ads-mcp-servers)** | `MCP` | 覆盖 Google、Meta、LinkedIn、TikTok、Reddit、Microsoft 和 Apple 广告及 SEO 的托管 MCP 服务器，所有改动都先以审批卡片呈现，经你批准后才会执行。<br>`/plugin marketplace add sprites-ai/claude-plugins` | `Claude Code` `通用` | — | — |
+| **[Sprites Ads MCP Servers](https://github.com/sprites-ai/ads-mcp-servers)** | `MCP` | 覆盖 Google、Meta、LinkedIn、TikTok、Reddit、Microsoft 和 Apple 广告及 SEO 的托管 MCP 服务器，所有改动都先以审批卡片呈现，经你批准后才会执行。<br>`/plugin marketplace add sprites-ai/claude-plugins` | `Claude Code` `通用` | 🔴 0/100 | — |
 
 ## OpenCode (898)
 
@@ -5220,7 +5220,7 @@
 | **[Kite](https://github.com/kitedotnew/kite-agent-plugins)** `官方` | `Plugin` | Kite 官方插件（托管 MCP 服务器 + 设计 Skill），让 Agent 在团队实时协作的 Kite 设计画布上绘制可编辑的图层（Frame、文本、组件、自动布局），并可将 Frame 复制为 HTML、React 或 Tailwind。<br>`/plugin marketplace add kitedotnew/kite-agent-plugins` | `Claude Code` `Codex` `Cursor` `通用` | 🔴 49/100 | ⭐ 0<br><sub>2026-11-12</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
 | **[Kling AI Plugin & MCP](https://github.com/klingai-tech/claude-plugin)** `官方` | `Plugin` | 可灵 AI（Kling AI）官方跨端插件，集成提示词分镜技能与 OAuth 2.1 远程 MCP 服务，支持视频生成、生图、动作控制与主体一致性复用。 | `通用` `Claude Code` `Cursor` `Codex` `+2` | 🔴 0/100 | — |
-| **[MimikFlow](https://github.com/mohamedalani/mimikflow-mcp)** `官方` | `Plugin` | MimikFlow（AI SDR）的官方插件、两个技能与远程 OAuth MCP。处理高意向线索（购买信号、帖子互动者、资料访客），在 LinkedIn、邮件和 WhatsApp 上跟进，查看优先致电对象，审批回复并跟踪已预约会议。付费 SaaS，提供 14 天试用。<br>`/plugin marketplace add mohamedalani/mimikflow-mcp` | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+2` | 🔴 0/100 | — |
+| **[MimikFlow](https://github.com/mohamedalani/mimikflow-mcp)** `官方` | `Plugin` | MimikFlow（AI SDR）的官方插件、两个技能与远程 OAuth MCP。处理高意向线索（购买信号、帖子互动者、资料访客），在 LinkedIn、邮件和 WhatsApp 上跟进，查看优先致电对象，审批回复并跟踪已预约会议。付费 SaaS，提供 14 天试用。<br>`/plugin marketplace add mohamedalani/mimikflow-mcp` | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+2` | — | — |
 | **[ReleasePad](https://github.com/felixmacx/releasepad-mcp-server)** `官方` | `MCP` | ReleasePad 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于起草、发布、安排并分析更新日志帖子。需要 ReleasePad Pro 方案。<br>`claude mcp add --transport http releasepad https://pro.releasepad.io/mcp` | `通用` | 🔴 0/100 | — |
 | **[Superpowers](https://github.com/obra/superpowers)** | `Plugin` | 面向编码 Agent 的结构化工程工作流插件，内置方案设计、严格 TDD、系统化调试与子代理驱动开发。<br>`/plugin install obra/superpowers` | `Claude Code` `Codex` `Cursor` `OpenCode` | — | ⭐ 333.5k<br><sub>2026-11-28</sub> |
 | **[wshobson/agents](https://github.com/wshobson/agents)** | `Plugin` | 多端模块化插件市场，组合专业子代理、技能与命令，覆盖多语言开发、测试、安全与架构工作流。<br>`/plugin marketplace add wshobson/agents` | `Claude Code` `Codex` `Cursor` `OpenCode` `+2` | — | ⭐ 43.3k<br><sub>2026-12-02</sub> |
@@ -5953,7 +5953,7 @@
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
-| **[Sprites Ads MCP Servers](https://github.com/sprites-ai/ads-mcp-servers)** | `MCP` | 覆盖 Google、Meta、LinkedIn、TikTok、Reddit、Microsoft 和 Apple 广告及 SEO 的托管 MCP 服务器，所有改动都先以审批卡片呈现，经你批准后才会执行。<br>`/plugin marketplace add sprites-ai/claude-plugins` | `Claude Code` `通用` | — | — |
+| **[Sprites Ads MCP Servers](https://github.com/sprites-ai/ads-mcp-servers)** | `MCP` | 覆盖 Google、Meta、LinkedIn、TikTok、Reddit、Microsoft 和 Apple 广告及 SEO 的托管 MCP 服务器，所有改动都先以审批卡片呈现，经你批准后才会执行。<br>`/plugin marketplace add sprites-ai/claude-plugins` | `Claude Code` `通用` | 🔴 0/100 | — |
 
 ## Antigravity (882)
 
@@ -6121,7 +6121,7 @@
 | **[Kite](https://github.com/kitedotnew/kite-agent-plugins)** `官方` | `Plugin` | Kite 官方插件（托管 MCP 服务器 + 设计 Skill），让 Agent 在团队实时协作的 Kite 设计画布上绘制可编辑的图层（Frame、文本、组件、自动布局），并可将 Frame 复制为 HTML、React 或 Tailwind。<br>`/plugin marketplace add kitedotnew/kite-agent-plugins` | `Claude Code` `Codex` `Cursor` `通用` | 🔴 49/100 | ⭐ 0<br><sub>2026-11-12</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
 | **[Kling AI Plugin & MCP](https://github.com/klingai-tech/claude-plugin)** `官方` | `Plugin` | 可灵 AI（Kling AI）官方跨端插件，集成提示词分镜技能与 OAuth 2.1 远程 MCP 服务，支持视频生成、生图、动作控制与主体一致性复用。 | `通用` `Claude Code` `Cursor` `Codex` `+2` | 🔴 0/100 | — |
-| **[MimikFlow](https://github.com/mohamedalani/mimikflow-mcp)** `官方` | `Plugin` | MimikFlow（AI SDR）的官方插件、两个技能与远程 OAuth MCP。处理高意向线索（购买信号、帖子互动者、资料访客），在 LinkedIn、邮件和 WhatsApp 上跟进，查看优先致电对象，审批回复并跟踪已预约会议。付费 SaaS，提供 14 天试用。<br>`/plugin marketplace add mohamedalani/mimikflow-mcp` | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+2` | 🔴 0/100 | — |
+| **[MimikFlow](https://github.com/mohamedalani/mimikflow-mcp)** `官方` | `Plugin` | MimikFlow（AI SDR）的官方插件、两个技能与远程 OAuth MCP。处理高意向线索（购买信号、帖子互动者、资料访客），在 LinkedIn、邮件和 WhatsApp 上跟进，查看优先致电对象，审批回复并跟踪已预约会议。付费 SaaS，提供 14 天试用。<br>`/plugin marketplace add mohamedalani/mimikflow-mcp` | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+2` | — | — |
 | **[ReleasePad](https://github.com/felixmacx/releasepad-mcp-server)** `官方` | `MCP` | ReleasePad 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于起草、发布、安排并分析更新日志帖子。需要 ReleasePad Pro 方案。<br>`claude mcp add --transport http releasepad https://pro.releasepad.io/mcp` | `通用` | 🔴 0/100 | — |
 | **[wshobson/agents](https://github.com/wshobson/agents)** | `Plugin` | 多端模块化插件市场，组合专业子代理、技能与命令，覆盖多语言开发、测试、安全与架构工作流。<br>`/plugin marketplace add wshobson/agents` | `Claude Code` `Codex` `Cursor` `OpenCode` `+2` | — | ⭐ 43.3k<br><sub>2026-12-02</sub> |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 28.9k<br><sub>2026-12-05</sub> |
@@ -6842,7 +6842,7 @@
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
-| **[Sprites Ads MCP Servers](https://github.com/sprites-ai/ads-mcp-servers)** | `MCP` | 覆盖 Google、Meta、LinkedIn、TikTok、Reddit、Microsoft 和 Apple 广告及 SEO 的托管 MCP 服务器，所有改动都先以审批卡片呈现，经你批准后才会执行。<br>`/plugin marketplace add sprites-ai/claude-plugins` | `Claude Code` `通用` | — | — |
+| **[Sprites Ads MCP Servers](https://github.com/sprites-ai/ads-mcp-servers)** | `MCP` | 覆盖 Google、Meta、LinkedIn、TikTok、Reddit、Microsoft 和 Apple 广告及 SEO 的托管 MCP 服务器，所有改动都先以审批卡片呈现，经你批准后才会执行。<br>`/plugin marketplace add sprites-ai/claude-plugins` | `Claude Code` `通用` | 🔴 0/100 | — |
 
 ## GitHub Copilot (887)
 
@@ -7012,7 +7012,7 @@
 | **[Kite](https://github.com/kitedotnew/kite-agent-plugins)** `官方` | `Plugin` | Kite 官方插件（托管 MCP 服务器 + 设计 Skill），让 Agent 在团队实时协作的 Kite 设计画布上绘制可编辑的图层（Frame、文本、组件、自动布局），并可将 Frame 复制为 HTML、React 或 Tailwind。<br>`/plugin marketplace add kitedotnew/kite-agent-plugins` | `Claude Code` `Codex` `Cursor` `通用` | 🔴 49/100 | ⭐ 0<br><sub>2026-11-12</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
 | **[Kling AI Plugin & MCP](https://github.com/klingai-tech/claude-plugin)** `官方` | `Plugin` | 可灵 AI（Kling AI）官方跨端插件，集成提示词分镜技能与 OAuth 2.1 远程 MCP 服务，支持视频生成、生图、动作控制与主体一致性复用。 | `通用` `Claude Code` `Cursor` `Codex` `+2` | 🔴 0/100 | — |
-| **[MimikFlow](https://github.com/mohamedalani/mimikflow-mcp)** `官方` | `Plugin` | MimikFlow（AI SDR）的官方插件、两个技能与远程 OAuth MCP。处理高意向线索（购买信号、帖子互动者、资料访客），在 LinkedIn、邮件和 WhatsApp 上跟进，查看优先致电对象，审批回复并跟踪已预约会议。付费 SaaS，提供 14 天试用。<br>`/plugin marketplace add mohamedalani/mimikflow-mcp` | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+2` | 🔴 0/100 | — |
+| **[MimikFlow](https://github.com/mohamedalani/mimikflow-mcp)** `官方` | `Plugin` | MimikFlow（AI SDR）的官方插件、两个技能与远程 OAuth MCP。处理高意向线索（购买信号、帖子互动者、资料访客），在 LinkedIn、邮件和 WhatsApp 上跟进，查看优先致电对象，审批回复并跟踪已预约会议。付费 SaaS，提供 14 天试用。<br>`/plugin marketplace add mohamedalani/mimikflow-mcp` | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+2` | — | — |
 | **[ReleasePad](https://github.com/felixmacx/releasepad-mcp-server)** `官方` | `MCP` | ReleasePad 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于起草、发布、安排并分析更新日志帖子。需要 ReleasePad Pro 方案。<br>`claude mcp add --transport http releasepad https://pro.releasepad.io/mcp` | `通用` | 🔴 0/100 | — |
 | **[wshobson/agents](https://github.com/wshobson/agents)** | `Plugin` | 多端模块化插件市场，组合专业子代理、技能与命令，覆盖多语言开发、测试、安全与架构工作流。<br>`/plugin marketplace add wshobson/agents` | `Claude Code` `Codex` `Cursor` `OpenCode` `+2` | — | ⭐ 43.3k<br><sub>2026-12-02</sub> |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 28.9k<br><sub>2026-12-05</sub> |
@@ -7736,7 +7736,7 @@
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
-| **[Sprites Ads MCP Servers](https://github.com/sprites-ai/ads-mcp-servers)** | `MCP` | 覆盖 Google、Meta、LinkedIn、TikTok、Reddit、Microsoft 和 Apple 广告及 SEO 的托管 MCP 服务器，所有改动都先以审批卡片呈现，经你批准后才会执行。<br>`/plugin marketplace add sprites-ai/claude-plugins` | `Claude Code` `通用` | — | — |
+| **[Sprites Ads MCP Servers](https://github.com/sprites-ai/ads-mcp-servers)** | `MCP` | 覆盖 Google、Meta、LinkedIn、TikTok、Reddit、Microsoft 和 Apple 广告及 SEO 的托管 MCP 服务器，所有改动都先以审批卡片呈现，经你批准后才会执行。<br>`/plugin marketplace add sprites-ai/claude-plugins` | `Claude Code` `通用` | 🔴 0/100 | — |
 
 ## Windsurf (865)
 
@@ -7904,7 +7904,7 @@
 | **[Kite](https://github.com/kitedotnew/kite-agent-plugins)** `官方` | `Plugin` | Kite 官方插件（托管 MCP 服务器 + 设计 Skill），让 Agent 在团队实时协作的 Kite 设计画布上绘制可编辑的图层（Frame、文本、组件、自动布局），并可将 Frame 复制为 HTML、React 或 Tailwind。<br>`/plugin marketplace add kitedotnew/kite-agent-plugins` | `Claude Code` `Codex` `Cursor` `通用` | 🔴 49/100 | ⭐ 0<br><sub>2026-11-12</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
 | **[Kling AI Plugin & MCP](https://github.com/klingai-tech/claude-plugin)** `官方` | `Plugin` | 可灵 AI（Kling AI）官方跨端插件，集成提示词分镜技能与 OAuth 2.1 远程 MCP 服务，支持视频生成、生图、动作控制与主体一致性复用。 | `通用` `Claude Code` `Cursor` `Codex` `+2` | 🔴 0/100 | — |
-| **[MimikFlow](https://github.com/mohamedalani/mimikflow-mcp)** `官方` | `Plugin` | MimikFlow（AI SDR）的官方插件、两个技能与远程 OAuth MCP。处理高意向线索（购买信号、帖子互动者、资料访客），在 LinkedIn、邮件和 WhatsApp 上跟进，查看优先致电对象，审批回复并跟踪已预约会议。付费 SaaS，提供 14 天试用。<br>`/plugin marketplace add mohamedalani/mimikflow-mcp` | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+2` | 🔴 0/100 | — |
+| **[MimikFlow](https://github.com/mohamedalani/mimikflow-mcp)** `官方` | `Plugin` | MimikFlow（AI SDR）的官方插件、两个技能与远程 OAuth MCP。处理高意向线索（购买信号、帖子互动者、资料访客），在 LinkedIn、邮件和 WhatsApp 上跟进，查看优先致电对象，审批回复并跟踪已预约会议。付费 SaaS，提供 14 天试用。<br>`/plugin marketplace add mohamedalani/mimikflow-mcp` | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+2` | — | — |
 | **[ReleasePad](https://github.com/felixmacx/releasepad-mcp-server)** `官方` | `MCP` | ReleasePad 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于起草、发布、安排并分析更新日志帖子。需要 ReleasePad Pro 方案。<br>`claude mcp add --transport http releasepad https://pro.releasepad.io/mcp` | `通用` | 🔴 0/100 | — |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 28.9k<br><sub>2026-12-05</sub> |
 | **[AI Research SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs)** | `Skill` | 全面的开源 AI 科研与机器学习工程技能库，覆盖模型微调、RLHF、推理优化与评测实验。 | `通用` `Claude Code` | — | ⭐ 15.0k<br><sub>2026-10-11</sub> |
@@ -8608,7 +8608,7 @@
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
-| **[Sprites Ads MCP Servers](https://github.com/sprites-ai/ads-mcp-servers)** | `MCP` | 覆盖 Google、Meta、LinkedIn、TikTok、Reddit、Microsoft 和 Apple 广告及 SEO 的托管 MCP 服务器，所有改动都先以审批卡片呈现，经你批准后才会执行。<br>`/plugin marketplace add sprites-ai/claude-plugins` | `Claude Code` `通用` | — | — |
+| **[Sprites Ads MCP Servers](https://github.com/sprites-ai/ads-mcp-servers)** | `MCP` | 覆盖 Google、Meta、LinkedIn、TikTok、Reddit、Microsoft 和 Apple 广告及 SEO 的托管 MCP 服务器，所有改动都先以审批卡片呈现，经你批准后才会执行。<br>`/plugin marketplace add sprites-ai/claude-plugins` | `Claude Code` `通用` | 🔴 0/100 | — |
 
 ## DeepSeek Harness (874)
 
@@ -8775,7 +8775,7 @@
 | **[Kite](https://github.com/kitedotnew/kite-agent-plugins)** `官方` | `Plugin` | Kite 官方插件（托管 MCP 服务器 + 设计 Skill），让 Agent 在团队实时协作的 Kite 设计画布上绘制可编辑的图层（Frame、文本、组件、自动布局），并可将 Frame 复制为 HTML、React 或 Tailwind。<br>`/plugin marketplace add kitedotnew/kite-agent-plugins` | `Claude Code` `Codex` `Cursor` `通用` | 🔴 49/100 | ⭐ 0<br><sub>2026-11-12</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
 | **[Kling AI Plugin & MCP](https://github.com/klingai-tech/claude-plugin)** `官方` | `Plugin` | 可灵 AI（Kling AI）官方跨端插件，集成提示词分镜技能与 OAuth 2.1 远程 MCP 服务，支持视频生成、生图、动作控制与主体一致性复用。 | `通用` `Claude Code` `Cursor` `Codex` `+2` | 🔴 0/100 | — |
-| **[MimikFlow](https://github.com/mohamedalani/mimikflow-mcp)** `官方` | `Plugin` | MimikFlow（AI SDR）的官方插件、两个技能与远程 OAuth MCP。处理高意向线索（购买信号、帖子互动者、资料访客），在 LinkedIn、邮件和 WhatsApp 上跟进，查看优先致电对象，审批回复并跟踪已预约会议。付费 SaaS，提供 14 天试用。<br>`/plugin marketplace add mohamedalani/mimikflow-mcp` | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+2` | 🔴 0/100 | — |
+| **[MimikFlow](https://github.com/mohamedalani/mimikflow-mcp)** `官方` | `Plugin` | MimikFlow（AI SDR）的官方插件、两个技能与远程 OAuth MCP。处理高意向线索（购买信号、帖子互动者、资料访客），在 LinkedIn、邮件和 WhatsApp 上跟进，查看优先致电对象，审批回复并跟踪已预约会议。付费 SaaS，提供 14 天试用。<br>`/plugin marketplace add mohamedalani/mimikflow-mcp` | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+2` | — | — |
 | **[ReleasePad](https://github.com/felixmacx/releasepad-mcp-server)** `官方` | `MCP` | ReleasePad 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于起草、发布、安排并分析更新日志帖子。需要 ReleasePad Pro 方案。<br>`claude mcp add --transport http releasepad https://pro.releasepad.io/mcp` | `通用` | 🔴 0/100 | — |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 28.9k<br><sub>2026-12-05</sub> |
 | **[AI Research SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs)** | `Skill` | 全面的开源 AI 科研与机器学习工程技能库，覆盖模型微调、RLHF、推理优化与评测实验。 | `通用` `Claude Code` | — | ⭐ 15.0k<br><sub>2026-10-11</sub> |
@@ -9489,7 +9489,7 @@
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
-| **[Sprites Ads MCP Servers](https://github.com/sprites-ai/ads-mcp-servers)** | `MCP` | 覆盖 Google、Meta、LinkedIn、TikTok、Reddit、Microsoft 和 Apple 广告及 SEO 的托管 MCP 服务器，所有改动都先以审批卡片呈现，经你批准后才会执行。<br>`/plugin marketplace add sprites-ai/claude-plugins` | `Claude Code` `通用` | — | — |
+| **[Sprites Ads MCP Servers](https://github.com/sprites-ai/ads-mcp-servers)** | `MCP` | 覆盖 Google、Meta、LinkedIn、TikTok、Reddit、Microsoft 和 Apple 广告及 SEO 的托管 MCP 服务器，所有改动都先以审批卡片呈现，经你批准后才会执行。<br>`/plugin marketplace add sprites-ai/claude-plugins` | `Claude Code` `通用` | 🔴 0/100 | — |
 
 ## Kiro (859)
 
@@ -9656,7 +9656,7 @@
 | **[Kite](https://github.com/kitedotnew/kite-agent-plugins)** `官方` | `Plugin` | Kite 官方插件（托管 MCP 服务器 + 设计 Skill），让 Agent 在团队实时协作的 Kite 设计画布上绘制可编辑的图层（Frame、文本、组件、自动布局），并可将 Frame 复制为 HTML、React 或 Tailwind。<br>`/plugin marketplace add kitedotnew/kite-agent-plugins` | `Claude Code` `Codex` `Cursor` `通用` | 🔴 49/100 | ⭐ 0<br><sub>2026-11-12</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
 | **[Kling AI Plugin & MCP](https://github.com/klingai-tech/claude-plugin)** `官方` | `Plugin` | 可灵 AI（Kling AI）官方跨端插件，集成提示词分镜技能与 OAuth 2.1 远程 MCP 服务，支持视频生成、生图、动作控制与主体一致性复用。 | `通用` `Claude Code` `Cursor` `Codex` `+2` | 🔴 0/100 | — |
-| **[MimikFlow](https://github.com/mohamedalani/mimikflow-mcp)** `官方` | `Plugin` | MimikFlow（AI SDR）的官方插件、两个技能与远程 OAuth MCP。处理高意向线索（购买信号、帖子互动者、资料访客），在 LinkedIn、邮件和 WhatsApp 上跟进，查看优先致电对象，审批回复并跟踪已预约会议。付费 SaaS，提供 14 天试用。<br>`/plugin marketplace add mohamedalani/mimikflow-mcp` | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+2` | 🔴 0/100 | — |
+| **[MimikFlow](https://github.com/mohamedalani/mimikflow-mcp)** `官方` | `Plugin` | MimikFlow（AI SDR）的官方插件、两个技能与远程 OAuth MCP。处理高意向线索（购买信号、帖子互动者、资料访客），在 LinkedIn、邮件和 WhatsApp 上跟进，查看优先致电对象，审批回复并跟踪已预约会议。付费 SaaS，提供 14 天试用。<br>`/plugin marketplace add mohamedalani/mimikflow-mcp` | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+2` | — | — |
 | **[ReleasePad](https://github.com/felixmacx/releasepad-mcp-server)** `官方` | `MCP` | ReleasePad 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于起草、发布、安排并分析更新日志帖子。需要 ReleasePad Pro 方案。<br>`claude mcp add --transport http releasepad https://pro.releasepad.io/mcp` | `通用` | 🔴 0/100 | — |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 28.9k<br><sub>2026-12-05</sub> |
 | **[AI Research SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs)** | `Skill` | 全面的开源 AI 科研与机器学习工程技能库，覆盖模型微调、RLHF、推理优化与评测实验。 | `通用` `Claude Code` | — | ⭐ 15.0k<br><sub>2026-10-11</sub> |
@@ -10355,7 +10355,7 @@
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
-| **[Sprites Ads MCP Servers](https://github.com/sprites-ai/ads-mcp-servers)** | `MCP` | 覆盖 Google、Meta、LinkedIn、TikTok、Reddit、Microsoft 和 Apple 广告及 SEO 的托管 MCP 服务器，所有改动都先以审批卡片呈现，经你批准后才会执行。<br>`/plugin marketplace add sprites-ai/claude-plugins` | `Claude Code` `通用` | — | — |
+| **[Sprites Ads MCP Servers](https://github.com/sprites-ai/ads-mcp-servers)** | `MCP` | 覆盖 Google、Meta、LinkedIn、TikTok、Reddit、Microsoft 和 Apple 广告及 SEO 的托管 MCP 服务器，所有改动都先以审批卡片呈现，经你批准后才会执行。<br>`/plugin marketplace add sprites-ai/claude-plugins` | `Claude Code` `通用` | 🔴 0/100 | — |
 
 ## Cline (859)
 
@@ -10522,7 +10522,7 @@
 | **[Kite](https://github.com/kitedotnew/kite-agent-plugins)** `官方` | `Plugin` | Kite 官方插件（托管 MCP 服务器 + 设计 Skill），让 Agent 在团队实时协作的 Kite 设计画布上绘制可编辑的图层（Frame、文本、组件、自动布局），并可将 Frame 复制为 HTML、React 或 Tailwind。<br>`/plugin marketplace add kitedotnew/kite-agent-plugins` | `Claude Code` `Codex` `Cursor` `通用` | 🔴 49/100 | ⭐ 0<br><sub>2026-11-12</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
 | **[Kling AI Plugin & MCP](https://github.com/klingai-tech/claude-plugin)** `官方` | `Plugin` | 可灵 AI（Kling AI）官方跨端插件，集成提示词分镜技能与 OAuth 2.1 远程 MCP 服务，支持视频生成、生图、动作控制与主体一致性复用。 | `通用` `Claude Code` `Cursor` `Codex` `+2` | 🔴 0/100 | — |
-| **[MimikFlow](https://github.com/mohamedalani/mimikflow-mcp)** `官方` | `Plugin` | MimikFlow（AI SDR）的官方插件、两个技能与远程 OAuth MCP。处理高意向线索（购买信号、帖子互动者、资料访客），在 LinkedIn、邮件和 WhatsApp 上跟进，查看优先致电对象，审批回复并跟踪已预约会议。付费 SaaS，提供 14 天试用。<br>`/plugin marketplace add mohamedalani/mimikflow-mcp` | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+2` | 🔴 0/100 | — |
+| **[MimikFlow](https://github.com/mohamedalani/mimikflow-mcp)** `官方` | `Plugin` | MimikFlow（AI SDR）的官方插件、两个技能与远程 OAuth MCP。处理高意向线索（购买信号、帖子互动者、资料访客），在 LinkedIn、邮件和 WhatsApp 上跟进，查看优先致电对象，审批回复并跟踪已预约会议。付费 SaaS，提供 14 天试用。<br>`/plugin marketplace add mohamedalani/mimikflow-mcp` | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+2` | — | — |
 | **[ReleasePad](https://github.com/felixmacx/releasepad-mcp-server)** `官方` | `MCP` | ReleasePad 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于起草、发布、安排并分析更新日志帖子。需要 ReleasePad Pro 方案。<br>`claude mcp add --transport http releasepad https://pro.releasepad.io/mcp` | `通用` | 🔴 0/100 | — |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 28.9k<br><sub>2026-12-05</sub> |
 | **[AI Research SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs)** | `Skill` | 全面的开源 AI 科研与机器学习工程技能库，覆盖模型微调、RLHF、推理优化与评测实验。 | `通用` `Claude Code` | — | ⭐ 15.0k<br><sub>2026-10-11</sub> |
@@ -11221,7 +11221,7 @@
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
-| **[Sprites Ads MCP Servers](https://github.com/sprites-ai/ads-mcp-servers)** | `MCP` | 覆盖 Google、Meta、LinkedIn、TikTok、Reddit、Microsoft 和 Apple 广告及 SEO 的托管 MCP 服务器，所有改动都先以审批卡片呈现，经你批准后才会执行。<br>`/plugin marketplace add sprites-ai/claude-plugins` | `Claude Code` `通用` | — | — |
+| **[Sprites Ads MCP Servers](https://github.com/sprites-ai/ads-mcp-servers)** | `MCP` | 覆盖 Google、Meta、LinkedIn、TikTok、Reddit、Microsoft 和 Apple 广告及 SEO 的托管 MCP 服务器，所有改动都先以审批卡片呈现，经你批准后才会执行。<br>`/plugin marketplace add sprites-ai/claude-plugins` | `Claude Code` `通用` | 🔴 0/100 | — |
 
 ## Pi (860)
 
@@ -11389,7 +11389,7 @@
 | **[Kite](https://github.com/kitedotnew/kite-agent-plugins)** `官方` | `Plugin` | Kite 官方插件（托管 MCP 服务器 + 设计 Skill），让 Agent 在团队实时协作的 Kite 设计画布上绘制可编辑的图层（Frame、文本、组件、自动布局），并可将 Frame 复制为 HTML、React 或 Tailwind。<br>`/plugin marketplace add kitedotnew/kite-agent-plugins` | `Claude Code` `Codex` `Cursor` `通用` | 🔴 49/100 | ⭐ 0<br><sub>2026-11-12</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
 | **[Kling AI Plugin & MCP](https://github.com/klingai-tech/claude-plugin)** `官方` | `Plugin` | 可灵 AI（Kling AI）官方跨端插件，集成提示词分镜技能与 OAuth 2.1 远程 MCP 服务，支持视频生成、生图、动作控制与主体一致性复用。 | `通用` `Claude Code` `Cursor` `Codex` `+2` | 🔴 0/100 | — |
-| **[MimikFlow](https://github.com/mohamedalani/mimikflow-mcp)** `官方` | `Plugin` | MimikFlow（AI SDR）的官方插件、两个技能与远程 OAuth MCP。处理高意向线索（购买信号、帖子互动者、资料访客），在 LinkedIn、邮件和 WhatsApp 上跟进，查看优先致电对象，审批回复并跟踪已预约会议。付费 SaaS，提供 14 天试用。<br>`/plugin marketplace add mohamedalani/mimikflow-mcp` | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+2` | 🔴 0/100 | — |
+| **[MimikFlow](https://github.com/mohamedalani/mimikflow-mcp)** `官方` | `Plugin` | MimikFlow（AI SDR）的官方插件、两个技能与远程 OAuth MCP。处理高意向线索（购买信号、帖子互动者、资料访客），在 LinkedIn、邮件和 WhatsApp 上跟进，查看优先致电对象，审批回复并跟踪已预约会议。付费 SaaS，提供 14 天试用。<br>`/plugin marketplace add mohamedalani/mimikflow-mcp` | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+2` | — | — |
 | **[ReleasePad](https://github.com/felixmacx/releasepad-mcp-server)** `官方` | `MCP` | ReleasePad 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于起草、发布、安排并分析更新日志帖子。需要 ReleasePad Pro 方案。<br>`claude mcp add --transport http releasepad https://pro.releasepad.io/mcp` | `通用` | 🔴 0/100 | — |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 28.9k<br><sub>2026-12-05</sub> |
 | **[AI Research SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs)** | `Skill` | 全面的开源 AI 科研与机器学习工程技能库，覆盖模型微调、RLHF、推理优化与评测实验。 | `通用` `Claude Code` | — | ⭐ 15.0k<br><sub>2026-10-11</sub> |
@@ -12088,5 +12088,5 @@
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
-| **[Sprites Ads MCP Servers](https://github.com/sprites-ai/ads-mcp-servers)** | `MCP` | 覆盖 Google、Meta、LinkedIn、TikTok、Reddit、Microsoft 和 Apple 广告及 SEO 的托管 MCP 服务器，所有改动都先以审批卡片呈现，经你批准后才会执行。<br>`/plugin marketplace add sprites-ai/claude-plugins` | `Claude Code` `通用` | — | — |
+| **[Sprites Ads MCP Servers](https://github.com/sprites-ai/ads-mcp-servers)** | `MCP` | 覆盖 Google、Meta、LinkedIn、TikTok、Reddit、Microsoft 和 Apple 广告及 SEO 的托管 MCP 服务器，所有改动都先以审批卡片呈现，经你批准后才会执行。<br>`/plugin marketplace add sprites-ai/claude-plugins` | `Claude Code` `通用` | 🔴 0/100 | — |
 
